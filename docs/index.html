@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reembolso Revisão Peugeot/Citroën FlexCare</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#eef6ff',
+              100: '#d9ebff',
+              600: '#0052a3',
+              800: '#003366',
+              900: '#002244'
+            },
+            emerald: { 500: '#10b981', 600: '#059669', 700: '#047857' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f1f5f9; }
+  </style>
+</head>
+
+<body class="min-h-screen text-slate-800 antialiased flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-brand-900 via-brand-800 to-slate-900 text-white shadow-lg sticky top-0 z-40">
+    <div class="max-w-md mx-auto px-4 py-3 flex items-center gap-3">
+      <div class="flex h-11 w-14 flex-shrink-0 items-center justify-center">
+        <img src="assets/img/Stellantis-Emblem.png" alt="Stellantis"
+          class="h-12 w-16 object-contain brightness-0 invert" onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="min-w-0 flex-1">
+        <h1 class="text-[15px] font-bold tracking-tight text-white leading-tight">
+          Reembolso Revisão
+          <span class="block text-[10px] font-semibold text-emerald-300 tracking-wide">FlexCare</span>
+        </h1>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-md mx-auto w-full px-4 pt-6 pb-10 space-y-4 flex-1 flex flex-col justify-center">
+
+    <!-- Card principal: em desenvolvimento -->
+    <section class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 text-center">
+      <div
+        class="w-16 h-16 mx-auto rounded-2xl bg-brand-50 text-brand-800 flex items-center justify-center text-2xl mb-4">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+      </div>
+
+      <h2 class="text-lg font-bold text-slate-900 leading-tight">Aplicação em desenvolvimento</h2>
+      <p class="text-sm text-slate-500 mt-2 leading-relaxed">
+        Estamos preparando o Consultor de Reembolso por Revisão. Em breve você poderá consultar o valor do
+        reembolso e o código do PN de cada revisão.
+      </p>
+
+      <!-- Destaque: disponível dia 14 -->
+      <div
+        class="mt-6 rounded-xl bg-gradient-to-br from-emerald-50 to-slate-50 border border-emerald-100 px-4 py-4 flex items-center justify-center gap-3">
+        <i class="fa-solid fa-calendar-check text-emerald-600 text-xl"></i>
+        <div class="text-left">
+          <p class="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">Disponível a partir de</p>
+          <p class="text-xl font-black text-brand-800 leading-tight">14 de dezembro</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rodapé discreto -->
+    <p class="text-center text-[11px] text-slate-400">
+      FlexCare
+    </p>
+
+  </main>
+
+</body>
+
+</html>
