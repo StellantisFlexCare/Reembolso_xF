@@ -1,0 +1,8 @@
+# Fonte de dados (planilha) — não versionar
+*.xlsx
+
+# Configuração local do Claude Code
+.claude/
+
+# Anotações locais
+notepd

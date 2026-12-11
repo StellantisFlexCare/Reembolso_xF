@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reembolso Revisão Peugeot/Citroën FlexCare</title>
+  <title>Reembolso de Revisão FlexCare - Consulta de PN</title>
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/favicon.png">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -15,77 +15,269 @@
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
           colors: {
             brand: {
               50: '#eef6ff',
               100: '#d9ebff',
               600: '#0052a3',
               800: '#003366',
-              900: '#002244'
+              900: '#002244',
             },
-            emerald: { 500: '#10b981', 600: '#059669', 700: '#047857' }
+            emerald: {
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857'
+            }
           }
         }
       }
     }
   </script>
-  <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #f1f5f9; }
-  </style>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body class="min-h-screen text-slate-800 antialiased flex flex-col">
 
-  <!-- Header -->
+  <!-- Header Superior -->
   <header class="bg-gradient-to-r from-brand-900 via-brand-800 to-slate-900 text-white shadow-lg sticky top-0 z-40">
-    <div class="max-w-md mx-auto px-4 py-3 flex items-center gap-3">
-      <div class="flex h-11 w-14 flex-shrink-0 items-center justify-center">
-        <img src="assets/img/Stellantis-Emblem.png" alt="Stellantis"
-          class="h-12 w-16 object-contain brightness-0 invert" onerror="this.style.visibility='hidden'">
+    <div class="w-full max-w-md md:max-w-none mx-auto px-4 md:px-8 py-3.5 flex items-center justify-between">
+      <div class="flex min-w-0 items-center space-x-3">
+        <div class="flex h-12 w-16 flex-shrink-0 items-center justify-center">
+          <img src="assets/img/Stellantis-Emblem.png" alt="Stellantis"
+            class="h-14 w-20 object-contain brightness-0 invert" onerror="this.style.visibility='hidden'">
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-[14px] font-bold tracking-tight text-white leading-tight">Reembolso de Revisão</h1>
+          <span class="text-[10px] font-semibold text-emerald-300 tracking-wide uppercase">FlexCare &middot; Consulta de PN</span>
+        </div>
       </div>
-      <div class="min-w-0 flex-1">
-        <h1 class="text-[15px] font-bold tracking-tight text-white leading-tight">
-          Reembolso Revisão
-          <span class="block text-[10px] font-semibold text-emerald-300 tracking-wide">FlexCare</span>
-        </h1>
-      </div>
+      <button onclick="openInfoModal()"
+        class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center transition"
+        title="Informações">
+        <i class="fa-solid fa-circle-info text-sm"></i>
+      </button>
     </div>
   </header>
 
-  <main class="max-w-md mx-auto w-full px-4 pt-6 pb-10 space-y-4 flex-1 flex flex-col justify-center">
+  <!-- Conteúdo Principal -->
+  <main class="w-full max-w-md md:max-w-none mx-auto px-4 md:px-8 pt-4 md:pt-6 pb-10 flex-1">
+    <div class="space-y-4 md:grid md:grid-cols-2 md:gap-6 md:space-y-0 md:items-start">
 
-    <!-- Card principal: em desenvolvimento -->
-    <section class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 text-center">
+    <!-- Coluna esquerda: seleção -->
+    <div class="space-y-4">
+
+    <!-- Card de Introdução -->
+    <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-100 flex items-center gap-3.5">
       <div
-        class="w-16 h-16 mx-auto rounded-2xl bg-brand-50 text-brand-800 flex items-center justify-center text-2xl mb-4">
-        <i class="fa-solid fa-screwdriver-wrench"></i>
+        class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 text-xl font-bold">
+        <i class="fa-solid fa-file-invoice-dollar"></i>
+      </div>
+      <div>
+        <h2 class="text-sm font-bold text-slate-800 leading-tight">Complemento da NF de peças</h2>
+        <p class="text-xs text-slate-500 mt-0.5">Encontre o PN e o valor para complementar o reembolso FlexCare.</p>
+      </div>
+    </div>
+
+    <!-- Foto do modelo -->
+    <div id="modelPhotoCard" class="hidden bg-white rounded-2xl p-3 shadow-sm border border-slate-100">
+      <img id="modelPhoto" alt="" class="mx-auto h-36 w-full object-contain">
+      <p id="modelPhotoLabel" class="text-center text-[11px] font-semibold text-slate-500 mt-1"></p>
+    </div>
+
+    <!-- Formulário de Seleção -->
+    <section class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center space-x-2">
+          <span
+            class="w-6 h-6 rounded-full bg-brand-800 text-white text-xs flex items-center justify-center font-bold">1</span>
+          <h3 class="text-sm font-bold text-slate-900 tracking-tight">Selecione o veículo e a revisão</h3>
+        </div>
       </div>
 
-      <h2 class="text-lg font-bold text-slate-900 leading-tight">Aplicação em desenvolvimento</h2>
-      <p class="text-sm text-slate-500 mt-2 leading-relaxed">
-        Estamos preparando o Consultor de Reembolso por Revisão. Em breve você poderá consultar o valor do
-        reembolso e o código do PN de cada revisão.
-      </p>
-
-      <!-- Destaque: disponível dia 14 -->
-      <div
-        class="mt-6 rounded-xl bg-gradient-to-br from-emerald-50 to-slate-50 border border-emerald-100 px-4 py-4 flex items-center justify-center gap-3">
-        <i class="fa-solid fa-calendar-check text-emerald-600 text-xl"></i>
-        <div class="text-left">
-          <p class="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">Disponível a partir de</p>
-          <p class="text-xl font-black text-brand-800 leading-tight">14 de dezembro</p>
+      <div class="space-y-3.5">
+        <!-- Marca -->
+        <div>
+          <label for="brandSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Marca</label>
+          <div class="relative">
+            <select id="brandSelect"
+              class="w-full bg-slate-50 border border-slate-200 text-slate-800 text-sm rounded-xl px-3.5 py-2.5 appearance-none focus:outline-none focus:ring-2 focus:ring-brand-800/40 focus:border-brand-800 font-medium transition">
+              <option value="" selected disabled>Selecione uma marca</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
+              <i class="fa-solid fa-chevron-down text-xs"></i>
+            </div>
+          </div>
         </div>
+
+        <!-- Modelo -->
+        <div>
+          <label for="modelSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Modelo</label>
+          <div class="relative">
+            <select id="modelSelect" disabled
+              class="w-full bg-slate-50 border border-slate-200 text-slate-800 text-sm rounded-xl px-3.5 py-2.5 appearance-none focus:outline-none focus:ring-2 focus:ring-brand-800/40 focus:border-brand-800 font-medium transition disabled:opacity-50 disabled:cursor-not-allowed">
+              <option value="" selected disabled>Selecione a marca primeiro</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
+              <i class="fa-solid fa-chevron-down text-xs"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Versão / Motorização -->
+        <div>
+          <label for="versionSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Versão / Motorização</label>
+          <div class="relative">
+            <select id="versionSelect" disabled
+              class="w-full bg-slate-50 border border-slate-200 text-slate-800 text-sm rounded-xl px-3.5 py-2.5 appearance-none focus:outline-none focus:ring-2 focus:ring-brand-800/40 focus:border-brand-800 font-medium transition disabled:opacity-50 disabled:cursor-not-allowed">
+              <option value="" selected disabled>Selecione o modelo primeiro</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
+              <i class="fa-solid fa-chevron-down text-xs"></i>
+            </div>
+          </div>
+          <p id="versionYear" class="text-[11px] text-slate-400 mt-1 hidden"></p>
+        </div>
+
+        <!-- Revisão -->
+        <div>
+          <label for="revisionSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Qual revisão?</label>
+          <div class="relative">
+            <select id="revisionSelect" disabled
+              class="w-full bg-slate-50 border border-slate-200 text-slate-800 text-sm rounded-xl px-3.5 py-2.5 appearance-none focus:outline-none focus:ring-2 focus:ring-brand-800/40 focus:border-brand-800 font-medium transition disabled:opacity-50 disabled:cursor-not-allowed">
+              <option value="" selected disabled>Selecione a versão primeiro</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
+              <i class="fa-solid fa-chevron-down text-xs"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Valor da NF -->
+        <div>
+          <label for="nfValue" class="block text-xs font-semibold text-slate-700 mb-1.5">Valor das peças do ESIGI</label>
+          <div class="relative">
+            <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center px-3.5 text-slate-400 text-sm font-semibold">R$</span>
+            <input type="text" id="nfValue" inputmode="numeric" placeholder="0,00"
+              class="w-full bg-slate-50 border border-slate-200 text-slate-800 text-sm rounded-xl pl-10 pr-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-800/40 focus:border-brand-800 font-medium transition">
+          </div>
+        </div>
+
+        <!-- Botão Calcular -->
+        <button id="calcBtn" onclick="calcular()"
+          class="w-full mt-2 bg-brand-800 hover:bg-brand-900 active:scale-[0.99] text-white py-3 px-4 rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+          <i class="fa-solid fa-calculator text-base text-emerald-400"></i>
+          <span>Calcular complemento</span>
+        </button>
       </div>
     </section>
 
-    <!-- Rodapé discreto -->
-    <p class="text-center text-[11px] text-slate-400">
-      FlexCare
-    </p>
+    </div><!-- /coluna esquerda -->
+
+    <!-- Coluna direita: resultado -->
+    <div class="space-y-4 md:sticky md:top-24">
+
+    <!-- Placeholder (desktop, antes de calcular) -->
+    <div id="resultPlaceholder"
+      class="hidden md:flex flex-col items-center justify-center text-center bg-white rounded-2xl p-8 shadow-sm border border-dashed border-slate-200 min-h-[320px]">
+      <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center text-2xl mb-3">
+        <i class="fa-solid fa-file-invoice-dollar"></i>
+      </div>
+      <p class="text-sm font-bold text-slate-600">O resultado aparece aqui</p>
+      <p class="text-xs text-slate-400 mt-1">Selecione o veículo e a revisão, informe o valor da NF e clique em calcular.</p>
+    </div>
+
+    <!-- Resultado -->
+    <section id="resultSection" class="hidden bg-white rounded-2xl p-5 shadow-sm border border-emerald-200/80">
+      <div class="flex items-center space-x-2 mb-3.5">
+        <span
+          class="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs flex items-center justify-center font-bold">2</span>
+        <h3 class="text-sm font-bold text-slate-900">Resultado</h3>
+      </div>
+
+      <!-- Mensagem para a concessionária -->
+      <div class="rounded-xl bg-gradient-to-br from-brand-50 to-slate-50 border border-brand-100 p-4">
+        <p class="text-sm text-slate-700 leading-relaxed">
+          Concessionária, você irá usar o PN fixo da marca, com o valor abaixo,
+          para complementar o valor do reembolso FlexCare na SG para emissão da NF de peças.
+        </p>
+
+        <!-- PN fixo da marca com copiar -->
+        <div class="mt-2 flex items-center gap-2">
+          <div class="flex-1 flex items-center justify-between bg-white border border-slate-200 rounded-lg px-3 py-2">
+            <div class="min-w-0">
+              <span class="block text-[10px] font-semibold text-slate-400 uppercase tracking-wider">PN fixo da marca</span>
+              <span id="resPnFixoMono" class="block text-sm font-bold text-slate-900 font-mono truncate">—</span>
+            </div>
+            <button id="copyPnFixoBtn" onclick="copyPnFixo()"
+              class="flex-shrink-0 ml-2 w-9 h-9 rounded-lg bg-brand-50 hover:bg-brand-100 text-brand-800 flex items-center justify-center transition"
+              title="Copiar PN fixo da marca">
+              <i class="fa-regular fa-copy text-sm"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Valor abaixo (destaque) -->
+        <div class="mt-3 relative rounded-xl bg-white border border-emerald-200 px-4 py-3.5 text-center">
+          <button id="copyValorBtn" onclick="copyValor()"
+            class="absolute top-2 right-2 w-8 h-8 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 flex items-center justify-center transition"
+            title="Copiar valor">
+            <i class="fa-regular fa-copy text-xs"></i>
+          </button>
+          <span class="block text-[10px] font-semibold text-slate-500 uppercase tracking-wider">Valor para complementar</span>
+          <span id="resValue" class="block text-3xl font-black text-emerald-700 tracking-tight leading-tight mt-0.5">R$ 0,00</span>
+          <p id="resValueNote" class="text-[11px] text-slate-400 mt-1 hidden"></p>
+        </div>
+      </div>
+
+      <!-- Memória de cálculo -->
+      <dl class="mt-4 text-xs divide-y divide-slate-100 border-y border-slate-100">
+        <div class="flex justify-between gap-3 py-2.5">
+          <dt class="text-slate-400">Veículo</dt>
+          <dd id="resVehicle" class="text-slate-900 font-medium text-right">—</dd>
+        </div>
+        <div class="flex justify-between gap-3 py-2.5">
+          <dt class="text-slate-400">Revisão</dt>
+          <dd id="resRevision" class="text-slate-900 font-medium text-right">—</dd>
+        </div>
+        <div class="flex justify-between gap-3 py-2.5">
+          <dt class="text-slate-400">Valor das peças do ESIGI</dt>
+          <dd id="resNf" class="text-slate-900 font-medium text-right">R$ 0,00</dd>
+        </div>
+        <div class="flex justify-between gap-3 py-2.5">
+          <dt class="text-slate-400">Reembolso das peças</dt>
+          <dd id="resTable" class="text-slate-900 font-medium text-right">R$ 0,00</dd>
+        </div>
+        <div class="flex justify-between items-center gap-3 py-2.5">
+          <dt class="text-slate-500 font-semibold">Valor para complementar</dt>
+          <dd id="resValueMini" class="text-emerald-700 font-bold text-sm text-right">R$ 0,00</dd>
+        </div>
+      </dl>
+
+      <p class="text-[10px] text-slate-400 mt-3 leading-relaxed">
+        Cálculo: reembolso das peças daquela revisão &minus; valor das peças do ESIGI.
+      </p>
+    </section>
+
+    </div><!-- /coluna direita -->
+    </div><!-- /grid -->
 
   </main>
 
+  <!-- Toast de Notificação -->
+  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 hidden transform transition-all duration-300">
+    <div
+      class="bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-xl flex items-center gap-2 border border-slate-700">
+      <i id="toastIcon" class="fa-solid fa-check-circle text-emerald-400"></i>
+      <span id="toastMessage">Copiado!</span>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/simulation.js"></script>
+  <script src="assets/js/app.js"></script>
 </body>
 
 </html>
