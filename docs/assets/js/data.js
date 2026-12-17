@@ -6307,6 +6307,146 @@ const REIMBURSEMENT_DATA = [
             ]
           }
         ]
+      },
+      {
+        "model": "Argo X",
+        "photo": "fiat-argo-x",
+        "versions": [
+          {
+            "id": "fiat_argo-x_01",
+            "name": "ARGO X 1.0",
+            "year": "2021 - 2026",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "9999905",
+                "value": 1128.0
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "9999905",
+                "value": 1762.0
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "9999905",
+                "value": 1128.0
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "9999905",
+                "value": 1065.0
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              }
+            ]
+          },
+          {
+            "id": "fiat_argo-x_02",
+            "name": "ARGO X 1.0T",
+            "year": "2021 - 2027",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "9999905",
+                "value": 1128.0
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "9999905",
+                "value": 1762.0
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "9999905",
+                "value": 1128.0
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "9999905",
+                "value": 1065.0
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              }
+            ]
+          }
+        ]
       }
     ]
   },
