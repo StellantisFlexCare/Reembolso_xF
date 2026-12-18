@@ -217,6 +217,14 @@ function playBrandIntro(brand) {
   const img = $('brandIntroLogo');
   if (img) { img.src = cfg.logo; img.alt = brand; }
 
+  // Recorta o brilho varrido pela silhueta do logo (sem borda retangular).
+  const shine = $('brandShine');
+  if (shine) {
+    const m = `url('${cfg.logo}')`;
+    shine.style.webkitMaskImage = m;
+    shine.style.maskImage = m;
+  }
+
   // fundo da marca
   Object.values(BRAND_TAKEOVER).forEach(c => el.classList.remove(c.introBg));
   el.classList.add(cfg.introBg);
