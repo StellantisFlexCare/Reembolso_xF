@@ -46,8 +46,10 @@
     <div class="w-full max-w-md md:max-w-none mx-auto px-4 md:px-8 py-3.5 flex items-center justify-between">
       <div class="flex min-w-0 items-center space-x-3">
         <div class="flex h-12 w-16 flex-shrink-0 items-center justify-center">
-          <img src="assets/img/Stellantis-Emblem.png" alt="Stellantis"
+          <img id="brandEmblem" src="assets/img/Stellantis-Emblem.png" alt="Stellantis"
             class="h-14 w-20 object-contain brightness-0 invert" onerror="this.style.visibility='hidden'">
+          <img id="brandEmblemAlt" src="" alt=""
+            class="hidden max-h-10 max-w-[70px] object-contain drop-shadow" onerror="this.style.visibility='hidden'">
         </div>
         <div class="min-w-0">
           <h1 class="text-[14px] font-bold tracking-tight text-white leading-tight">Reembolso de Revisão</h1>
@@ -266,12 +268,37 @@
 
   </main>
 
+  <!-- Rodapé de divulgação do desenvolvedor -->
+  <footer class="border-t border-slate-200/70 bg-white/50">
+    <div class="w-full max-w-md md:max-w-none mx-auto px-4 md:px-8 py-6 flex flex-col items-center gap-2.5 text-center">
+      <p class="text-sm font-semibold text-slate-700">Desenvolvido por Gabriel Lucas</p>
+      <div class="flex items-center gap-3 mt-1">
+        <a href="https://instagram.com/31biel" target="_blank" rel="noopener" aria-label="Instagram de Gabriel Lucas"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-500 shadow-sm hover:text-brand-800 hover:border-brand-800 transition-colors">
+          <i class="fa-brands fa-instagram text-lg"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/gabriellucassousa/" target="_blank" rel="noopener" aria-label="LinkedIn de Gabriel Lucas"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-500 shadow-sm hover:text-brand-800 hover:border-brand-800 transition-colors">
+          <i class="fa-brands fa-linkedin-in text-lg"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
   <!-- Toast de Notificação -->
   <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 hidden transform transition-all duration-300">
     <div
       class="bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-xl flex items-center gap-2 border border-slate-700">
       <i id="toastIcon" class="fa-solid fa-check-circle text-emerald-400"></i>
       <span id="toastMessage">Copiado!</span>
+    </div>
+  </div>
+
+  <!-- Intro de marca em tela cheia (RAM / Jeep) — logo definida por JS -->
+  <div id="brandIntro" class="hidden" onclick="hideBrandIntro()" role="presentation" aria-hidden="true">
+    <div id="brandIntroStage">
+      <img id="brandIntroLogo" src="" alt="">
+      <div id="brandShine" aria-hidden="true"></div>
     </div>
   </div>
 

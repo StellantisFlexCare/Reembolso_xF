@@ -1858,1930 +1858,889 @@ const REIMBURSEMENT_DATA = [
     "brand": "Fiat",
     "models": [
       {
-        "model": "Uno",
-        "photo": "fiat-uno",
+        "model": "Titano",
+        "photo": "fiat-titano",
         "versions": [
           {
-            "id": "fiat_uno_01",
-            "name": "UNO 1.0 FIRE",
-            "year": "2021",
+            "id": "fiat_titano_01",
+            "name": "TITANO 2.2D DW12 MT",
+            "year": "2025",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIUN101",
-                "value": 315.99
+                "pn": "CSFITI101",
+                "value": 1396.35
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIUN102",
-                "value": 385.44
+                "pn": "CSFITI102",
+                "value": 1270.2
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIUN103",
-                "value": 288.82
+                "pn": "CSFITI103",
+                "value": 999.44
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIUN104",
-                "value": 330.3
+                "pn": "CSFITI104",
+                "value": 1160.32
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIUN105",
-                "value": 241.23
+                "pn": "CSFITI105",
+                "value": 1021.27
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIUN106",
-                "value": 566.48
+                "pn": "CSFITI106",
+                "value": 1200.05
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIUN107",
-                "value": 248.39
+                "pn": "CSFITI107",
+                "value": 999.44
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIUN108",
-                "value": 330.3
+                "pn": "CSFITI108",
+                "value": 452.38
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIUN109",
-                "value": 288.82
+                "pn": "CSFITI109",
+                "value": 995.86
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIUN110",
-                "value": 337.46
+                "pn": "CSFITI110",
+                "value": 1169.27
               }
             ]
           },
           {
-            "id": "fiat_uno_02",
-            "name": "UNO 1.0 FIREFLY",
-            "year": "2021",
+            "id": "fiat_titano_02",
+            "name": "TITANO 2.2D DW12 AT",
+            "year": "2024 - 2025",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIUN201",
-                "value": 292.77
+                "pn": "CSFITI201",
+                "value": 1396.35
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIUN202",
-                "value": 366.92
+                "pn": "CSFITI202",
+                "value": 1270.2
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIUN203",
-                "value": 227.59
+                "pn": "CSFITI203",
+                "value": 999.44
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIUN204",
-                "value": 753.88
+                "pn": "CSFITI204",
+                "value": 1160.32
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIUN205",
-                "value": 225.8
+                "pn": "CSFITI205",
+                "value": 1021.27
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIUN206",
-                "value": 416.36
+                "pn": "CSFITI206",
+                "value": 1200.05
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIUN207",
-                "value": 231.17
+                "pn": "CSFITI207",
+                "value": 999.44
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIUN208",
-                "value": 753.88
+                "pn": "CSFITI208",
+                "value": 452.38
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIUN209",
-                "value": 227.59
+                "pn": "CSFITI209",
+                "value": 780.4
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIUN210",
-                "value": 320.85
+                "pn": "CSFITI210",
+                "value": 1169.27
               }
             ]
           },
           {
-            "id": "fiat_uno_03",
-            "name": "UNO 1.3 FIREFLY",
-            "year": "antigo",
+            "id": "fiat_titano_03",
+            "name": "TITANO 2.2D DS MT MY26",
+            "year": "2026",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIUN301",
-                "value": 362.97
+                "pn": "CSFITI301",
+                "value": 1350.18
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIUN302",
-                "value": 434.07
+                "pn": "CSFITI302",
+                "value": 1239.42
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIUN303",
-                "value": 289.99
+                "pn": "CSFITI303",
+                "value": 968.66
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIUN304",
-                "value": 962.68
+                "pn": "CSFITI304",
+                "value": 1129.54
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIUN305",
-                "value": 288.2
+                "pn": "CSFITI305",
+                "value": 959.71
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIUN306",
-                "value": 478.76
+                "pn": "CSFITI306",
+                "value": 1046.15
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIUN307",
-                "value": 293.57
+                "pn": "CSFITI307",
+                "value": 968.66
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIUN308",
-                "value": 962.68
+                "pn": "CSFITI308",
+                "value": 1129.54
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIUN309",
-                "value": 289.99
+                "pn": "CSFITI309",
+                "value": 965.08
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIUN310",
-                "value": 383.25
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "model": "Palio",
-        "photo": "fiat-palio",
-        "versions": [
-          {
-            "id": "fiat_palio_01",
-            "name": "PALIO WEEKEND 1.4",
-            "year": "antigo",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIPA101",
-                "value": 306.99
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIPA102",
-                "value": 341.33
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIPA103",
-                "value": 280.82
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIPA104",
-                "value": 288.7
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIPA105",
-                "value": 236.81
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIPA106",
-                "value": 525.87
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIPA107",
-                "value": 240.39
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIPA108",
-                "value": 288.7
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIPA109",
-                "value": 280.82
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIPA110",
-                "value": 294.07
+                "pn": "CSFITI310",
+                "value": 1138.49
               }
             ]
           },
           {
-            "id": "fiat_palio_02",
-            "name": "PALIO WEEKEND 1.8",
-            "year": "antigo",
+            "id": "fiat_titano_04",
+            "name": "TITANO 2.2D DS AT MY26",
+            "year": "2026",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIPA201",
-                "value": 426.15
+                "pn": "CSFITI401",
+                "value": 1350.18
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIPA202",
-                "value": 488.69
+                "pn": "CSFITI402",
+                "value": 1239.42
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIPA203",
-                "value": 501.5
+                "pn": "CSFITI403",
+                "value": 968.66
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIPA204",
-                "value": 424.74
+                "pn": "CSFITI404",
+                "value": 1129.54
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIPA205",
-                "value": 334.26
+                "pn": "CSFITI405",
+                "value": 959.71
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIPA206",
-                "value": 743.95
+                "pn": "CSFITI406",
+                "value": 1138.49
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIPA207",
-                "value": 336.05
+                "pn": "CSFITI407",
+                "value": 968.66
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIPA208",
-                "value": 424.74
+                "pn": "CSFITI408",
+                "value": 1129.54
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIPA209",
-                "value": 501.5
+                "pn": "CSFITI409",
+                "value": 965.08
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIPA210",
-                "value": 428.32
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "model": "Fiorino",
-        "photo": "fiat-fiorino",
-        "versions": [
-          {
-            "id": "fiat_fiorino_01",
-            "name": "FIORINO 1.4 (21/22)",
-            "year": "2022 - 2024",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIFI101",
-                "value": 307.35
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIFI102",
-                "value": 380.79
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIFI103",
-                "value": 345.2
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIFI104",
-                "value": 320.51
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIFI105",
-                "value": 242.18
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIFI106",
-                "value": 630.02
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIFI107",
-                "value": 247.55
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIFI108",
-                "value": 335.82
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIFI109",
-                "value": 345.2
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIFI110",
-                "value": 320.51
+                "pn": "CSFITI410",
+                "value": 1138.49
               }
             ]
           },
           {
-            "id": "fiat_fiorino_02",
-            "name": "FIORINO 1.4 (21/21)",
-            "year": "2021",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIFI201",
-                "value": 245.79
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIFI202",
-                "value": 303.84
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIFI203",
-                "value": 314.42
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIFI204",
-                "value": 335.9
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIFI205",
-                "value": 165.23
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIFI206",
-                "value": 537.68
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIFI207",
-                "value": 185.99
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIFI208",
-                "value": 212.7
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIFI209",
-                "value": 314.42
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIFI210",
-                "value": 320.51
-              }
-            ]
-          },
-          {
-            "id": "fiat_fiorino_03",
-            "name": "FIORINO 1.3 até MY26",
-            "year": "2025 - 2026",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIFI301",
-                "value": 427.86
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIFI302",
-                "value": 481.85
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIFI303",
-                "value": 337.57
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIFI304",
-                "value": 994.87
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIFI305",
-                "value": 347.59
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIFI306",
-                "value": 558.22
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIFI307",
-                "value": 352.96
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIFI308",
-                "value": 994.87
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIFI309",
-                "value": 337.57
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIFI310",
-                "value": 430.83
-              }
-            ]
-          },
-          {
-            "id": "fiat_fiorino_04",
-            "name": "FIORINO 1.3 MY27",
+            "id": "fiat_titano_05",
+            "name": "TITANO 2.2D DS MT MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIFI401",
-                "value": 366.3
+                "pn": "CSFITI501",
+                "value": 1350.18
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIFI402",
-                "value": 435.68
+                "pn": "CSFITI502",
+                "value": 1239.42
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIFI403",
-                "value": 291.4
+                "pn": "CSFITI503",
+                "value": 968.66
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIFI404",
-                "value": 964.09
+                "pn": "CSFITI504",
+                "value": 1129.54
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIFI405",
-                "value": 286.03
+                "pn": "CSFITI505",
+                "value": 959.71
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIFI406",
-                "value": 496.66
+                "pn": "CSFITI506",
+                "value": 1127.75
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIFI407",
-                "value": 291.4
+                "pn": "CSFITI507",
+                "value": 968.66
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIFI408",
-                "value": 964.09
+                "pn": "CSFITI508",
+                "value": 1129.54
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIFI409",
-                "value": 291.4
+                "pn": "CSFITI509",
+                "value": 965.08
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIFI410",
-                "value": 384.66
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "model": "Strada",
-        "photo": "fiat-strada",
-        "versions": [
-          {
-            "id": "fiat_strada_01",
-            "name": "NOVA STRADA 1.3 até MY26",
-            "year": "2021 - 2026",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIST101",
-                "value": 427.86
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIST102",
-                "value": 481.85
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIST103",
-                "value": 337.57
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIST104",
-                "value": 994.87
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIST105",
-                "value": 347.59
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIST106",
-                "value": 446.22
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIST107",
-                "value": 352.96
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIST108",
-                "value": 994.87
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIST109",
-                "value": 337.57
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIST110",
-                "value": 430.83
+                "pn": "CSFITI510",
+                "value": 1138.49
               }
             ]
           },
           {
-            "id": "fiat_strada_02",
-            "name": "NOVA STRADA 1.3 MY27",
+            "id": "fiat_titano_06",
+            "name": "TITANO 2.2D DS AT MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIST201",
-                "value": 366.3
+                "pn": "CSFITI601",
+                "value": 1350.18
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIST202",
-                "value": 435.68
+                "pn": "CSFITI602",
+                "value": 1239.42
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIST203",
-                "value": 291.4
+                "pn": "CSFITI603",
+                "value": 968.66
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIST204",
-                "value": 964.09
+                "pn": "CSFITI604",
+                "value": 1129.54
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIST205",
-                "value": 286.03
+                "pn": "CSFITI605",
+                "value": 959.71
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIST206",
-                "value": 384.66
+                "pn": "CSFITI606",
+                "value": 1138.49
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIST207",
-                "value": 291.4
+                "pn": "CSFITI607",
+                "value": 968.66
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIST208",
-                "value": 964.09
+                "pn": "CSFITI608",
+                "value": 1129.54
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIST209",
-                "value": 291.4
+                "pn": "CSFITI609",
+                "value": 965.08
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIST210",
-                "value": 384.66
-              }
-            ]
-          },
-          {
-            "id": "fiat_strada_03",
-            "name": "NOVA STRADA 1.4",
-            "year": "2021 - 2022",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIST301",
-                "value": 307.35
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIST302",
-                "value": 380.79
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIST303",
-                "value": 345.2
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIST304",
-                "value": 320.51
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIST305",
-                "value": 242.18
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIST306",
-                "value": 706.82
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIST307",
-                "value": 247.55
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIST308",
-                "value": 335.82
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIST309",
-                "value": 345.2
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIST310",
-                "value": 320.51
-              }
-            ]
-          },
-          {
-            "id": "fiat_strada_04",
-            "name": "NOVA STRADA 1.0T",
-            "year": "2024 - 2026",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIST401",
-                "value": 476.37
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIST402",
-                "value": 434.43
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIST403",
-                "value": 542.37
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIST404",
-                "value": 392.58
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIST405",
-                "value": 390.79
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIST406",
-                "value": 943.21
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIST407",
-                "value": 394.37
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIST408",
-                "value": 392.58
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIST409",
-                "value": 542.37
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIST410",
-                "value": 389.0
-              }
-            ]
-          },
-          {
-            "id": "fiat_strada_05",
-            "name": "NOVA STRADA 1.0T MY27",
-            "year": "2027",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIST501",
-                "value": 414.81
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIST502",
-                "value": 372.87
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIST503",
-                "value": 480.81
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIST504",
-                "value": 331.02
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIST505",
-                "value": 329.23
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIST506",
-                "value": 897.04
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIST507",
-                "value": 332.81
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIST508",
-                "value": 331.02
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIST509",
-                "value": 480.81
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIST510",
-                "value": 327.44
+                "pn": "CSFITI610",
+                "value": 1138.49
               }
             ]
           }
         ]
       },
       {
-        "model": "Argo",
-        "photo": "fiat-argo",
+        "model": "500e",
+        "photo": "fiat-500e",
         "versions": [
           {
-            "id": "fiat_argo_01",
-            "name": "ARGO 1.0",
-            "year": "2021 - 2026",
+            "id": "fiat_500e_01",
+            "name": "500e",
+            "year": "2022",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIAG101",
-                "value": 292.59
+                "pn": "CSFI5E101",
+                "value": 0.36
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIAG102",
-                "value": 365.04
+                "pn": "CSFI5E102",
+                "value": 218.26
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIAG103",
-                "value": 227.59
+                "pn": "CSFI5E103",
+                "value": null
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIAG104",
-                "value": 752.09
+                "pn": "CSFI5E104",
+                "value": 186.41
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIAG105",
-                "value": 225.8
+                "pn": "CSFI5E105",
+                "value": null
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIAG106",
-                "value": 320.85
+                "pn": "CSFI5E106",
+                "value": 186.41
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIAG107",
-                "value": 227.59
+                "pn": "CSFI5E107",
+                "value": null
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIAG108",
-                "value": 752.09
+                "pn": "CSFI5E108",
+                "value": 186.41
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIAG109",
-                "value": 227.59
+                "pn": "CSFI5E109",
+                "value": null
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIAG110",
-                "value": 320.85
-              }
-            ]
-          },
-          {
-            "id": "fiat_argo_02",
-            "name": "ARGO 1.3 AT",
-            "year": "2021 - 2027",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIAG201",
-                "value": 366.3
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIAG202",
-                "value": 435.68
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIAG203",
-                "value": 291.4
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIAG204",
-                "value": 964.09
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIAG205",
-                "value": 286.03
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIAG206",
-                "value": 384.66
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIAG207",
-                "value": 291.4
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIAG208",
-                "value": 964.09
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIAG209",
-                "value": 291.4
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIAG210",
-                "value": 384.66
-              }
-            ]
-          },
-          {
-            "id": "fiat_argo_03",
-            "name": "ARGO 1.8",
-            "year": "2021",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIAG301",
-                "value": 461.97
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIAG302",
-                "value": 525.69
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIAG303",
-                "value": 380.58
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIAG304",
-                "value": 457.73
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIAG305",
-                "value": 377.0
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIAG306",
-                "value": 968.71
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIAG307",
-                "value": 380.58
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIAG308",
-                "value": 457.73
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIAG309",
-                "value": 380.58
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIAG310",
-                "value": 468.47
+                "pn": "CSFI5E110",
+                "value": 186.41
               }
             ]
           }
         ]
       },
       {
-        "model": "Grand Siena",
-        "photo": "fiat-grand-siena",
+        "model": "Fastback",
+        "photo": "fiat-fastback",
         "versions": [
           {
-            "id": "fiat_grand-siena_01",
-            "name": "GRAND SIENA 1.0",
-            "year": "2021",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIGS101",
-                "value": 306.99
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIGS102",
-                "value": 377.03
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIGS103",
-                "value": 375.22
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIGS104",
-                "value": 322.3
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIGS105",
-                "value": 235.02
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIGS106",
-                "value": 602.9
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIGS107",
-                "value": 240.39
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIGS108",
-                "value": 322.3
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIGS109",
-                "value": 375.22
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIGS110",
-                "value": 327.67
-              }
-            ]
-          },
-          {
-            "id": "fiat_grand-siena_02",
-            "name": "GRAND SIENA 1.4",
-            "year": "2021",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFICS201",
-                "value": 306.99
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFICS202",
-                "value": 377.03
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFICS203",
-                "value": 341.62
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFICS204",
-                "value": 322.3
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFICS205",
-                "value": 235.02
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFICS206",
-                "value": 593.3
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFICS207",
-                "value": 240.39
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFICS208",
-                "value": 322.3
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFICS209",
-                "value": 341.62
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFICS210",
-                "value": 327.67
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "model": "Mobi",
-        "photo": "fiat-mobi",
-        "versions": [
-          {
-            "id": "fiat_mobi_01",
-            "name": "MOBI 1.0 FIRE",
-            "year": "2021 - 2025",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIMB101",
-                "value": 307.08
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIMB102",
-                "value": 377.03
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIMB103",
-                "value": 376.21
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIMB104",
-                "value": 327.67
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIMB105",
-                "value": 221.5
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIMB106",
-                "value": 730.67
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIMB107",
-                "value": 242.18
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIMB108",
-                "value": 327.67
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIMB109",
-                "value": 376.21
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIMB110",
-                "value": 329.46
-              }
-            ]
-          },
-          {
-            "id": "fiat_mobi_02",
-            "name": "MOBI FIREFLY",
-            "year": "2025 - 2026",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIMB201",
-                "value": 406.17
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIMB202",
-                "value": 395.82
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIMB203",
-                "value": 301.19
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIMB204",
-                "value": 767.48
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIMB205",
-                "value": 299.4
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIMB206",
-                "value": 151.56
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIMB207",
-                "value": 331.97
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIMB208",
-                "value": 767.48
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIMB209",
-                "value": 301.19
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIMB210",
-                "value": 320.85
-              }
-            ]
-          },
-          {
-            "id": "fiat_mobi_03",
-            "name": "MOBI FIREFLY MY27",
-            "year": "2027",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIMB301",
-                "value": 375.39
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIMB302",
-                "value": 365.04
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIMB303",
-                "value": 301.19
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIMB304",
-                "value": 752.09
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIMB305",
-                "value": 299.4
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIMB306",
-                "value": 320.85
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIMB307",
-                "value": 301.19
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIMB308",
-                "value": 752.09
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIMB309",
-                "value": 301.19
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIMB310",
-                "value": 320.85
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "model": "Doblo",
-        "photo": "fiat-doblo",
-        "versions": [
-          {
-            "id": "fiat_doblo_01",
-            "name": "DOBLO 1.8",
-            "year": "2021",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFIDB101",
-                "value": 41.85
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFIDB102",
-                "value": 488.69
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFIDB103",
-                "value": 501.5
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFIDB104",
-                "value": 424.74
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFIDB105",
-                "value": 333.27
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFIDB106",
-                "value": 743.95
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFIDB107",
-                "value": 336.05
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFIDB108",
-                "value": 424.74
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFIDB109",
-                "value": 501.5
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFIDB110",
-                "value": 428.32
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "model": "Cronos",
-        "photo": "fiat-cronos",
-        "versions": [
-          {
-            "id": "fiat_cronos_01",
-            "name": "CRONOS 1.0 até MY26",
+            "id": "fiat_fastback_01",
+            "name": "FASTBACK 1.0T MY26",
             "year": "2023 - 2026",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFICR101",
-                "value": 323.37
+                "pn": "CSFIFA101",
+                "value": 547.47
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFICR102",
-                "value": 365.04
+                "pn": "CSFIFA102",
+                "value": 501.58
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFICR103",
-                "value": 242.98
+                "pn": "CSFIFA103",
+                "value": 605.57
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFICR104",
-                "value": 536.63
+                "pn": "CSFIFA104",
+                "value": 455.78
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFICR105",
-                "value": 225.8
+                "pn": "CSFIFA105",
+                "value": 454.79
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFICR106",
-                "value": 259.29
+                "pn": "CSFIFA106",
+                "value": 992.81
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFICR107",
-                "value": 258.37
+                "pn": "CSFIFA107",
+                "value": 457.57
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFICR108",
-                "value": 536.63
+                "pn": "CSFIFA108",
+                "value": 455.78
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFICR109",
-                "value": 242.98
+                "pn": "CSFIFA109",
+                "value": 605.57
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFICR110",
-                "value": 290.07
+                "pn": "CSFIFA110",
+                "value": 453.0
               }
             ]
           },
           {
-            "id": "fiat_cronos_02",
-            "name": "CRONOS 1.0 MY27",
+            "id": "fiat_fastback_02",
+            "name": "FASTBACK 1.0T até MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFICR201",
-                "value": 292.59
+                "pn": "CSFIFA201",
+                "value": 485.91
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFICR202",
-                "value": 365.04
+                "pn": "CSFIFA202",
+                "value": 440.02
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFICR203",
-                "value": 227.59
+                "pn": "CSFIFA203",
+                "value": 544.01
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFICR204",
-                "value": 752.09
+                "pn": "CSFIFA204",
+                "value": 394.22
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFICR205",
-                "value": 225.8
+                "pn": "CSFIFA205",
+                "value": 393.23
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFICR206",
-                "value": 320.85
+                "pn": "CSFIFA206",
+                "value": 946.64
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFICR207",
-                "value": 227.59
+                "pn": "CSFIFA207",
+                "value": 396.01
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFICR208",
-                "value": 752.09
+                "pn": "CSFIFA208",
+                "value": 394.22
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFICR209",
-                "value": 227.59
+                "pn": "CSFIFA209",
+                "value": 544.01
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFICR210",
-                "value": 320.85
+                "pn": "CSFIFA210",
+                "value": 391.44
               }
             ]
           },
           {
-            "id": "fiat_cronos_03",
-            "name": "CRONOS 1.3 até MY26",
-            "year": "2021 - 2026",
+            "id": "fiat_fastback_03",
+            "name": "FASTBACK 1.0T MHEV",
+            "year": "2025 - 2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFICR301",
-                "value": 412.47
+                "pn": "CSFIFA301",
+                "value": 485.91
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFICR302",
-                "value": 420.29
+                "pn": "CSFIFA302",
+                "value": 440.02
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFICR303",
-                "value": 322.18
+                "pn": "CSFIFA303",
+                "value": 544.01
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFICR304",
-                "value": 748.63
+                "pn": "CSFIFA304",
+                "value": 394.22
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFICR305",
-                "value": 332.2
+                "pn": "CSFIFA305",
+                "value": 393.23
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFICR306",
-                "value": 338.49
+                "pn": "CSFIFA306",
+                "value": 946.64
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFICR307",
-                "value": 337.57
+                "pn": "CSFIFA307",
+                "value": 396.01
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFICR308",
-                "value": 748.63
+                "pn": "CSFIFA308",
+                "value": 394.22
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFICR309",
-                "value": 322.18
+                "pn": "CSFIFA309",
+                "value": 544.01
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFICR310",
-                "value": 369.27
+                "pn": "CSFIFA310",
+                "value": 391.44
               }
             ]
           },
           {
-            "id": "fiat_cronos_04",
-            "name": "CRONOS 1.3 MY27",
+            "id": "fiat_fastback_04",
+            "name": "FASTBACK ABARTH 1.3T até MY26",
+            "year": "2023 - 2026",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIFA401",
+                "value": 665.37
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIFA402",
+                "value": 712.38
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIFA403",
+                "value": 562.37
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIFA404",
+                "value": 652.39
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIFA405",
+                "value": 558.79
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIFA406",
+                "value": 1189.23
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIFA407",
+                "value": 562.37
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIFA408",
+                "value": 652.39
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIFA409",
+                "value": 562.37
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIFA410",
+                "value": 650.6
+              }
+            ]
+          },
+          {
+            "id": "fiat_fastback_05",
+            "name": "FASTBACK 1.3T MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFICR401",
-                "value": 366.3
+                "pn": "CSFIFA501",
+                "value": 603.81
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFICR402",
-                "value": 435.68
+                "pn": "CSFIFA502",
+                "value": 650.82
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFICR403",
-                "value": 291.4
+                "pn": "CSFIFA503",
+                "value": 500.81
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFICR404",
-                "value": 964.09
+                "pn": "CSFIFA504",
+                "value": 590.83
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFICR405",
-                "value": 286.03
+                "pn": "CSFIFA505",
+                "value": 497.23
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFICR406",
-                "value": 384.66
+                "pn": "CSFIFA506",
+                "value": 1127.67
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFICR407",
-                "value": 291.4
+                "pn": "CSFIFA507",
+                "value": 500.81
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFICR408",
-                "value": 964.09
+                "pn": "CSFIFA508",
+                "value": 590.83
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFICR409",
-                "value": 291.4
+                "pn": "CSFIFA509",
+                "value": 500.81
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFICR410",
-                "value": 384.66
+                "pn": "CSFIFA510",
+                "value": 589.04
               }
             ]
           },
           {
-            "id": "fiat_cronos_05",
-            "name": "CRONOS 1.8",
-            "year": "2021",
+            "id": "fiat_fastback_06",
+            "name": "FASTBACK ABARTH 1.3T MY27",
+            "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFICR501",
-                "value": 461.97
+                "pn": "CSFIFA601",
+                "value": 603.81
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFICR502",
-                "value": 525.69
+                "pn": "CSFIFA602",
+                "value": 650.82
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFICR503",
-                "value": 380.58
+                "pn": "CSFIFA603",
+                "value": 500.81
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFICR504",
-                "value": 457.73
+                "pn": "CSFIFA604",
+                "value": 590.83
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFICR505",
-                "value": 377.0
+                "pn": "CSFIFA605",
+                "value": 497.23
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFICR506",
-                "value": 968.71
+                "pn": "CSFIFA606",
+                "value": 1127.67
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFICR507",
-                "value": 380.58
+                "pn": "CSFIFA607",
+                "value": 500.81
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFICR508",
-                "value": 457.73
+                "pn": "CSFIFA608",
+                "value": 590.83
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFICR509",
-                "value": 380.58
+                "pn": "CSFIFA609",
+                "value": 500.81
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFICR510",
-                "value": 468.47
+                "pn": "CSFIFA610",
+                "value": 589.04
               }
             ]
           }
@@ -4330,408 +3289,761 @@ const REIMBURSEMENT_DATA = [
         ]
       },
       {
-        "model": "Fastback",
-        "photo": "fiat-fastback",
+        "model": "Scudo",
+        "photo": "fiat-scudo",
         "versions": [
           {
-            "id": "fiat_fastback_01",
-            "name": "FASTBACK 1.0T MY26",
-            "year": "2023 - 2026",
+            "id": "fiat_scudo_01",
+            "name": "SCUDO 1.5",
+            "year": "2023 - 2024",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIFA101",
-                "value": 547.47
+                "pn": "CSFITO401",
+                "value": 1239.3
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIFA102",
-                "value": 501.58
+                "pn": "CSFITO402",
+                "value": 1134.37
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIFA103",
-                "value": 605.57
+                "pn": "CSFITO403",
+                "value": 1280.8
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIFA104",
-                "value": 455.78
+                "pn": "CSFITO404",
+                "value": 1012.52
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIFA105",
-                "value": 454.79
+                "pn": "CSFITO405",
+                "value": 1033.2
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIFA106",
-                "value": 992.81
+                "pn": "CSFITO406",
+                "value": 3653.26
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIFA107",
-                "value": 457.57
+                "pn": "CSFITO407",
+                "value": 1033.2
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIFA108",
-                "value": 455.78
+                "pn": "CSFITO408",
+                "value": 1029.62
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIFA109",
-                "value": 605.57
+                "pn": "CSFITO409",
+                "value": 1280.8
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIFA110",
-                "value": 453.0
+                "pn": "CSFITO410",
+                "value": 1046.72
               }
             ]
           },
           {
-            "id": "fiat_fastback_02",
-            "name": "FASTBACK 1.0T até MY27",
+            "id": "fiat_scudo_02",
+            "name": "e-SCUDO",
+            "year": "2023",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFITO501",
+                "value": 142.92
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFITO502",
+                "value": 107.62
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFITO503",
+                "value": 72.32
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFITO504",
+                "value": 470.42
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFITO505",
+                "value": 72.32
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFITO506",
+                "value": 72.32
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFITO507",
+                "value": 72.32
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFITO508",
+                "value": 470.42
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFITO509",
+                "value": 72.32
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFITO510",
+                "value": 72.32
+              }
+            ]
+          },
+          {
+            "id": "fiat_scudo_03",
+            "name": "SCUDO 2.2D",
+            "year": "2025 - Atual",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFITO601",
+                "value": 1414.8
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFITO602",
+                "value": 1315.73
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFITO603",
+                "value": 1199.94
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFITO604",
+                "value": 1194.88
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFITO605",
+                "value": 1206.3
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFITO606",
+                "value": 1077.96
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFITO607",
+                "value": 1206.3
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFITO608",
+                "value": 1194.88
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFITO609",
+                "value": 1199.94
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFITO610",
+                "value": 1194.88
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "Doblo",
+        "photo": "fiat-doblo",
+        "versions": [
+          {
+            "id": "fiat_doblo_01",
+            "name": "DOBLO 1.8",
+            "year": "2021",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIDB101",
+                "value": 41.85
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIDB102",
+                "value": 488.69
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIDB103",
+                "value": 501.5
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIDB104",
+                "value": 424.74
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIDB105",
+                "value": 333.27
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIDB106",
+                "value": 743.95
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIDB107",
+                "value": 336.05
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIDB108",
+                "value": 424.74
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIDB109",
+                "value": 501.5
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIDB110",
+                "value": 428.32
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "Strada",
+        "photo": "fiat-strada",
+        "versions": [
+          {
+            "id": "fiat_strada_01",
+            "name": "NOVA STRADA 1.3 até MY26",
+            "year": "2021 - 2026",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIST101",
+                "value": 427.86
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIST102",
+                "value": 481.85
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIST103",
+                "value": 337.57
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIST104",
+                "value": 994.87
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIST105",
+                "value": 347.59
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIST106",
+                "value": 446.22
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIST107",
+                "value": 352.96
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIST108",
+                "value": 994.87
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIST109",
+                "value": 337.57
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIST110",
+                "value": 430.83
+              }
+            ]
+          },
+          {
+            "id": "fiat_strada_02",
+            "name": "NOVA STRADA 1.3 MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIFA201",
-                "value": 485.91
+                "pn": "CSFIST201",
+                "value": 366.3
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIFA202",
-                "value": 440.02
+                "pn": "CSFIST202",
+                "value": 435.68
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIFA203",
-                "value": 544.01
+                "pn": "CSFIST203",
+                "value": 291.4
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIFA204",
-                "value": 394.22
+                "pn": "CSFIST204",
+                "value": 964.09
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIFA205",
-                "value": 393.23
+                "pn": "CSFIST205",
+                "value": 286.03
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIFA206",
-                "value": 946.64
+                "pn": "CSFIST206",
+                "value": 384.66
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIFA207",
-                "value": 396.01
+                "pn": "CSFIST207",
+                "value": 291.4
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIFA208",
-                "value": 394.22
+                "pn": "CSFIST208",
+                "value": 964.09
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIFA209",
-                "value": 544.01
+                "pn": "CSFIST209",
+                "value": 291.4
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIFA210",
-                "value": 391.44
+                "pn": "CSFIST210",
+                "value": 384.66
               }
             ]
           },
           {
-            "id": "fiat_fastback_03",
-            "name": "FASTBACK 1.0T MHEV",
-            "year": "2025 - 2027",
+            "id": "fiat_strada_03",
+            "name": "NOVA STRADA 1.4",
+            "year": "2021 - 2022",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIFA301",
-                "value": 485.91
+                "pn": "CSFIST301",
+                "value": 307.35
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIFA302",
-                "value": 440.02
+                "pn": "CSFIST302",
+                "value": 380.79
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIFA303",
-                "value": 544.01
+                "pn": "CSFIST303",
+                "value": 345.2
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIFA304",
-                "value": 394.22
+                "pn": "CSFIST304",
+                "value": 320.51
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIFA305",
-                "value": 393.23
+                "pn": "CSFIST305",
+                "value": 242.18
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIFA306",
-                "value": 946.64
+                "pn": "CSFIST306",
+                "value": 706.82
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIFA307",
-                "value": 396.01
+                "pn": "CSFIST307",
+                "value": 247.55
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIFA308",
-                "value": 394.22
+                "pn": "CSFIST308",
+                "value": 335.82
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIFA309",
-                "value": 544.01
+                "pn": "CSFIST309",
+                "value": 345.2
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIFA310",
-                "value": 391.44
+                "pn": "CSFIST310",
+                "value": 320.51
               }
             ]
           },
           {
-            "id": "fiat_fastback_04",
-            "name": "FASTBACK ABARTH 1.3T até MY26",
-            "year": "2023 - 2026",
+            "id": "fiat_strada_04",
+            "name": "NOVA STRADA 1.0T",
+            "year": "2024 - 2026",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIFA401",
-                "value": 665.37
+                "pn": "CSFIST401",
+                "value": 476.37
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIFA402",
-                "value": 712.38
+                "pn": "CSFIST402",
+                "value": 434.43
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIFA403",
-                "value": 562.37
+                "pn": "CSFIST403",
+                "value": 542.37
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIFA404",
-                "value": 652.39
+                "pn": "CSFIST404",
+                "value": 392.58
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIFA405",
-                "value": 558.79
+                "pn": "CSFIST405",
+                "value": 390.79
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIFA406",
-                "value": 1189.23
+                "pn": "CSFIST406",
+                "value": 943.21
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIFA407",
-                "value": 562.37
+                "pn": "CSFIST407",
+                "value": 394.37
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIFA408",
-                "value": 652.39
+                "pn": "CSFIST408",
+                "value": 392.58
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIFA409",
-                "value": 562.37
+                "pn": "CSFIST409",
+                "value": 542.37
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIFA410",
-                "value": 650.6
+                "pn": "CSFIST410",
+                "value": 389.0
               }
             ]
           },
           {
-            "id": "fiat_fastback_05",
-            "name": "FASTBACK 1.3T MY27",
+            "id": "fiat_strada_05",
+            "name": "NOVA STRADA 1.0T MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIFA501",
-                "value": 603.81
+                "pn": "CSFIST501",
+                "value": 414.81
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIFA502",
-                "value": 650.82
+                "pn": "CSFIST502",
+                "value": 372.87
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIFA503",
-                "value": 500.81
+                "pn": "CSFIST503",
+                "value": 480.81
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIFA504",
-                "value": 590.83
+                "pn": "CSFIST504",
+                "value": 331.02
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIFA505",
-                "value": 497.23
+                "pn": "CSFIST505",
+                "value": 329.23
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIFA506",
-                "value": 1127.67
+                "pn": "CSFIST506",
+                "value": 897.04
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIFA507",
-                "value": 500.81
+                "pn": "CSFIST507",
+                "value": 332.81
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIFA508",
-                "value": 590.83
+                "pn": "CSFIST508",
+                "value": 331.02
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIFA509",
-                "value": 500.81
+                "pn": "CSFIST509",
+                "value": 480.81
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIFA510",
-                "value": 589.04
+                "pn": "CSFIST510",
+                "value": 327.44
               }
             ]
-          },
+          }
+        ]
+      },
+      {
+        "model": "Argo X",
+        "photo": "fiat-argo-x",
+        "versions": [
           {
-            "id": "fiat_fastback_06",
-            "name": "FASTBACK ABARTH 1.3T MY27",
-            "year": "2027",
+            "id": "fiat_argo-x_01",
+            "name": "ARGO X 1.0",
+            "year": "2021 - 2026",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFIFA601",
-                "value": 603.81
+                "pn": "9999905",
+                "value": 1027.0
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFIFA602",
-                "value": 650.82
+                "pn": "9999905",
+                "value": 1046.0
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFIFA603",
-                "value": 500.81
+                "pn": "9999905",
+                "value": 1128.0
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFIFA604",
-                "value": 590.83
+                "pn": "9999905",
+                "value": 1046.0
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFIFA605",
-                "value": 497.23
+                "pn": "9999905",
+                "value": 1762.0
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFIFA606",
-                "value": 1127.67
+                "pn": "9999905",
+                "value": 1027.0
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFIFA607",
-                "value": 500.81
+                "pn": "9999905",
+                "value": 1046.0
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFIFA608",
-                "value": 590.83
+                "pn": "9999905",
+                "value": 1128.0
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFIFA609",
-                "value": 500.81
+                "pn": "9999905",
+                "value": 1065.0
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFIFA610",
-                "value": 589.04
+                "pn": "9999905",
+                "value": 1027.0
+              }
+            ]
+          },
+          {
+            "id": "fiat_argo-x_02",
+            "name": "ARGO X 1.0T",
+            "year": "2021 - 2027",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "9999905",
+                "value": 1128.0
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "9999905",
+                "value": 1762.0
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "9999905",
+                "value": 1046.0
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "9999905",
+                "value": 1128.0
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "9999905",
+                "value": 1065.0
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "9999905",
+                "value": 1027.0
               }
             ]
           }
@@ -5347,615 +4659,755 @@ const REIMBURSEMENT_DATA = [
         ]
       },
       {
-        "model": "Titano",
-        "photo": "fiat-titano",
+        "model": "Cronos",
+        "photo": "fiat-cronos",
         "versions": [
           {
-            "id": "fiat_titano_01",
-            "name": "TITANO 2.2D DW12 MT",
-            "year": "2025",
+            "id": "fiat_cronos_01",
+            "name": "CRONOS 1.0 até MY26",
+            "year": "2023 - 2026",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFITI101",
-                "value": 1396.35
+                "pn": "CSFICR101",
+                "value": 323.37
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFITI102",
-                "value": 1270.2
+                "pn": "CSFICR102",
+                "value": 365.04
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFITI103",
-                "value": 999.44
+                "pn": "CSFICR103",
+                "value": 242.98
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFITI104",
-                "value": 1160.32
+                "pn": "CSFICR104",
+                "value": 536.63
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFITI105",
-                "value": 1021.27
+                "pn": "CSFICR105",
+                "value": 225.8
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFITI106",
-                "value": 1200.05
+                "pn": "CSFICR106",
+                "value": 259.29
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFITI107",
-                "value": 999.44
+                "pn": "CSFICR107",
+                "value": 258.37
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFITI108",
-                "value": 452.38
+                "pn": "CSFICR108",
+                "value": 536.63
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFITI109",
-                "value": 995.86
+                "pn": "CSFICR109",
+                "value": 242.98
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFITI110",
-                "value": 1169.27
+                "pn": "CSFICR110",
+                "value": 290.07
               }
             ]
           },
           {
-            "id": "fiat_titano_02",
-            "name": "TITANO 2.2D DW12 AT",
-            "year": "2024 - 2025",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFITI201",
-                "value": 1396.35
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFITI202",
-                "value": 1270.2
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFITI203",
-                "value": 999.44
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFITI204",
-                "value": 1160.32
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFITI205",
-                "value": 1021.27
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFITI206",
-                "value": 1200.05
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFITI207",
-                "value": 999.44
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFITI208",
-                "value": 452.38
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFITI209",
-                "value": 780.4
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFITI210",
-                "value": 1169.27
-              }
-            ]
-          },
-          {
-            "id": "fiat_titano_03",
-            "name": "TITANO 2.2D DS MT MY26",
-            "year": "2026",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFITI301",
-                "value": 1350.18
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFITI302",
-                "value": 1239.42
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFITI303",
-                "value": 968.66
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFITI304",
-                "value": 1129.54
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFITI305",
-                "value": 959.71
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFITI306",
-                "value": 1046.15
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFITI307",
-                "value": 968.66
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFITI308",
-                "value": 1129.54
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFITI309",
-                "value": 965.08
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFITI310",
-                "value": 1138.49
-              }
-            ]
-          },
-          {
-            "id": "fiat_titano_04",
-            "name": "TITANO 2.2D DS AT MY26",
-            "year": "2026",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSFITI401",
-                "value": 1350.18
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSFITI402",
-                "value": 1239.42
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSFITI403",
-                "value": 968.66
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSFITI404",
-                "value": 1129.54
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSFITI405",
-                "value": 959.71
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSFITI406",
-                "value": 1138.49
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSFITI407",
-                "value": 968.66
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSFITI408",
-                "value": 1129.54
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSFITI409",
-                "value": 965.08
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSFITI410",
-                "value": 1138.49
-              }
-            ]
-          },
-          {
-            "id": "fiat_titano_05",
-            "name": "TITANO 2.2D DS MT MY27",
+            "id": "fiat_cronos_02",
+            "name": "CRONOS 1.0 MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFITI501",
-                "value": 1350.18
+                "pn": "CSFICR201",
+                "value": 292.59
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFITI502",
-                "value": 1239.42
+                "pn": "CSFICR202",
+                "value": 365.04
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFITI503",
-                "value": 968.66
+                "pn": "CSFICR203",
+                "value": 227.59
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFITI504",
-                "value": 1129.54
+                "pn": "CSFICR204",
+                "value": 752.09
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFITI505",
-                "value": 959.71
+                "pn": "CSFICR205",
+                "value": 225.8
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFITI506",
-                "value": 1127.75
+                "pn": "CSFICR206",
+                "value": 320.85
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFITI507",
-                "value": 968.66
+                "pn": "CSFICR207",
+                "value": 227.59
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFITI508",
-                "value": 1129.54
+                "pn": "CSFICR208",
+                "value": 752.09
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFITI509",
-                "value": 965.08
+                "pn": "CSFICR209",
+                "value": 227.59
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFITI510",
-                "value": 1138.49
+                "pn": "CSFICR210",
+                "value": 320.85
               }
             ]
           },
           {
-            "id": "fiat_titano_06",
-            "name": "TITANO 2.2D DS AT MY27",
+            "id": "fiat_cronos_03",
+            "name": "CRONOS 1.3 até MY26",
+            "year": "2021 - 2026",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFICR301",
+                "value": 412.47
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFICR302",
+                "value": 420.29
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFICR303",
+                "value": 322.18
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFICR304",
+                "value": 748.63
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFICR305",
+                "value": 332.2
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFICR306",
+                "value": 338.49
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFICR307",
+                "value": 337.57
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFICR308",
+                "value": 748.63
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFICR309",
+                "value": 322.18
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFICR310",
+                "value": 369.27
+              }
+            ]
+          },
+          {
+            "id": "fiat_cronos_04",
+            "name": "CRONOS 1.3 MY27",
             "year": "2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFITI601",
-                "value": 1350.18
+                "pn": "CSFICR401",
+                "value": 366.3
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFITI602",
-                "value": 1239.42
+                "pn": "CSFICR402",
+                "value": 435.68
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFITI603",
-                "value": 968.66
+                "pn": "CSFICR403",
+                "value": 291.4
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFITI604",
-                "value": 1129.54
+                "pn": "CSFICR404",
+                "value": 964.09
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFITI605",
-                "value": 959.71
+                "pn": "CSFICR405",
+                "value": 286.03
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFITI606",
-                "value": 1138.49
+                "pn": "CSFICR406",
+                "value": 384.66
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFITI607",
-                "value": 968.66
+                "pn": "CSFICR407",
+                "value": 291.4
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFITI608",
-                "value": 1129.54
+                "pn": "CSFICR408",
+                "value": 964.09
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFITI609",
-                "value": 965.08
+                "pn": "CSFICR409",
+                "value": 291.4
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFITI610",
-                "value": 1138.49
+                "pn": "CSFICR410",
+                "value": 384.66
+              }
+            ]
+          },
+          {
+            "id": "fiat_cronos_05",
+            "name": "CRONOS 1.8",
+            "year": "2021",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFICR501",
+                "value": 461.97
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFICR502",
+                "value": 525.69
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFICR503",
+                "value": 380.58
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFICR504",
+                "value": 457.73
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFICR505",
+                "value": 377.0
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFICR506",
+                "value": 968.71
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFICR507",
+                "value": 380.58
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFICR508",
+                "value": 457.73
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFICR509",
+                "value": 380.58
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFICR510",
+                "value": 468.47
               }
             ]
           }
         ]
       },
       {
-        "model": "Scudo",
-        "photo": "fiat-scudo",
+        "model": "Argo",
+        "photo": "fiat-argo",
         "versions": [
           {
-            "id": "fiat_scudo_01",
-            "name": "SCUDO 1.5",
-            "year": "2023 - 2024",
+            "id": "fiat_argo_01",
+            "name": "ARGO 1.0",
+            "year": "2021 - 2026",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFITO401",
-                "value": 1239.3
+                "pn": "CSFIAG101",
+                "value": 292.59
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFITO402",
-                "value": 1134.37
+                "pn": "CSFIAG102",
+                "value": 365.04
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFITO403",
-                "value": 1280.8
+                "pn": "CSFIAG103",
+                "value": 227.59
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFITO404",
-                "value": 1012.52
+                "pn": "CSFIAG104",
+                "value": 752.09
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFITO405",
-                "value": 1033.2
+                "pn": "CSFIAG105",
+                "value": 225.8
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFITO406",
-                "value": 3653.26
+                "pn": "CSFIAG106",
+                "value": 320.85
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFITO407",
-                "value": 1033.2
+                "pn": "CSFIAG107",
+                "value": 227.59
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFITO408",
-                "value": 1029.62
+                "pn": "CSFIAG108",
+                "value": 752.09
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFITO409",
-                "value": 1280.8
+                "pn": "CSFIAG109",
+                "value": 227.59
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFITO410",
-                "value": 1046.72
+                "pn": "CSFIAG110",
+                "value": 320.85
               }
             ]
           },
           {
-            "id": "fiat_scudo_02",
-            "name": "e-SCUDO",
-            "year": "2023",
+            "id": "fiat_argo_02",
+            "name": "ARGO 1.3 AT",
+            "year": "2021 - 2027",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFITO501",
-                "value": 142.92
+                "pn": "CSFIAG201",
+                "value": 366.3
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFITO502",
-                "value": 107.62
+                "pn": "CSFIAG202",
+                "value": 435.68
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFITO503",
-                "value": 72.32
+                "pn": "CSFIAG203",
+                "value": 291.4
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFITO504",
-                "value": 470.42
+                "pn": "CSFIAG204",
+                "value": 964.09
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFITO505",
-                "value": 72.32
+                "pn": "CSFIAG205",
+                "value": 286.03
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFITO506",
-                "value": 72.32
+                "pn": "CSFIAG206",
+                "value": 384.66
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFITO507",
-                "value": 72.32
+                "pn": "CSFIAG207",
+                "value": 291.4
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFITO508",
-                "value": 470.42
+                "pn": "CSFIAG208",
+                "value": 964.09
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFITO509",
-                "value": 72.32
+                "pn": "CSFIAG209",
+                "value": 291.4
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFITO510",
-                "value": 72.32
+                "pn": "CSFIAG210",
+                "value": 384.66
               }
             ]
           },
           {
-            "id": "fiat_scudo_03",
-            "name": "SCUDO 2.2D",
-            "year": "2025 - Atual",
+            "id": "fiat_argo_03",
+            "name": "ARGO 1.8",
+            "year": "2021",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFITO601",
-                "value": 1414.8
+                "pn": "CSFIAG301",
+                "value": 461.97
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFITO602",
-                "value": 1315.73
+                "pn": "CSFIAG302",
+                "value": 525.69
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFITO603",
-                "value": 1199.94
+                "pn": "CSFIAG303",
+                "value": 380.58
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFITO604",
-                "value": 1194.88
+                "pn": "CSFIAG304",
+                "value": 457.73
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFITO605",
-                "value": 1206.3
+                "pn": "CSFIAG305",
+                "value": 377.0
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFITO606",
-                "value": 1077.96
+                "pn": "CSFIAG306",
+                "value": 968.71
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFITO607",
-                "value": 1206.3
+                "pn": "CSFIAG307",
+                "value": 380.58
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFITO608",
-                "value": 1194.88
+                "pn": "CSFIAG308",
+                "value": 457.73
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFITO609",
-                "value": 1199.94
+                "pn": "CSFIAG309",
+                "value": 380.58
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFITO610",
-                "value": 1194.88
+                "pn": "CSFIAG310",
+                "value": 468.47
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "Mobi",
+        "photo": "fiat-mobi",
+        "versions": [
+          {
+            "id": "fiat_mobi_01",
+            "name": "MOBI 1.0 FIRE",
+            "year": "2021 - 2025",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIMB101",
+                "value": 307.08
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIMB102",
+                "value": 377.03
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIMB103",
+                "value": 376.21
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIMB104",
+                "value": 327.67
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIMB105",
+                "value": 221.5
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIMB106",
+                "value": 730.67
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIMB107",
+                "value": 242.18
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIMB108",
+                "value": 327.67
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIMB109",
+                "value": 376.21
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIMB110",
+                "value": 329.46
+              }
+            ]
+          },
+          {
+            "id": "fiat_mobi_02",
+            "name": "MOBI FIREFLY",
+            "year": "2025 - 2026",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIMB201",
+                "value": 406.17
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIMB202",
+                "value": 395.82
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIMB203",
+                "value": 301.19
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIMB204",
+                "value": 767.48
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIMB205",
+                "value": 299.4
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIMB206",
+                "value": 151.56
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIMB207",
+                "value": 331.97
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIMB208",
+                "value": 767.48
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIMB209",
+                "value": 301.19
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIMB210",
+                "value": 320.85
+              }
+            ]
+          },
+          {
+            "id": "fiat_mobi_03",
+            "name": "MOBI FIREFLY MY27",
+            "year": "2027",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIMB301",
+                "value": 375.39
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIMB302",
+                "value": 365.04
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIMB303",
+                "value": 301.19
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIMB304",
+                "value": 752.09
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIMB305",
+                "value": 299.4
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIMB306",
+                "value": 320.85
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIMB307",
+                "value": 301.19
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIMB308",
+                "value": 752.09
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIMB309",
+                "value": 301.19
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIMB310",
+                "value": 320.85
               }
             ]
           }
@@ -6236,213 +5688,761 @@ const REIMBURSEMENT_DATA = [
         ]
       },
       {
-        "model": "500e",
-        "photo": "fiat-500e",
+        "model": "Fiorino",
+        "photo": "fiat-fiorino",
         "versions": [
           {
-            "id": "fiat_500e_01",
-            "name": "500e",
-            "year": "2022",
+            "id": "fiat_fiorino_01",
+            "name": "FIORINO 1.4 (21/22)",
+            "year": "2022 - 2024",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSFI5E101",
-                "value": 0.36
+                "pn": "CSFIFI101",
+                "value": 307.35
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSFI5E102",
-                "value": 218.26
+                "pn": "CSFIFI102",
+                "value": 380.79
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSFI5E103",
-                "value": null
+                "pn": "CSFIFI103",
+                "value": 345.2
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSFI5E104",
-                "value": 186.41
+                "pn": "CSFIFI104",
+                "value": 320.51
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSFI5E105",
-                "value": null
+                "pn": "CSFIFI105",
+                "value": 242.18
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSFI5E106",
-                "value": 186.41
+                "pn": "CSFIFI106",
+                "value": 630.02
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "CSFI5E107",
-                "value": null
+                "pn": "CSFIFI107",
+                "value": 247.55
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "CSFI5E108",
-                "value": 186.41
+                "pn": "CSFIFI108",
+                "value": 335.82
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "CSFI5E109",
-                "value": null
+                "pn": "CSFIFI109",
+                "value": 345.2
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "CSFI5E110",
-                "value": 186.41
+                "pn": "CSFIFI110",
+                "value": 320.51
+              }
+            ]
+          },
+          {
+            "id": "fiat_fiorino_02",
+            "name": "FIORINO 1.4 (21/21)",
+            "year": "2021",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIFI201",
+                "value": 245.79
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIFI202",
+                "value": 303.84
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIFI203",
+                "value": 314.42
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIFI204",
+                "value": 335.9
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIFI205",
+                "value": 165.23
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIFI206",
+                "value": 537.68
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIFI207",
+                "value": 185.99
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIFI208",
+                "value": 212.7
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIFI209",
+                "value": 314.42
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIFI210",
+                "value": 320.51
+              }
+            ]
+          },
+          {
+            "id": "fiat_fiorino_03",
+            "name": "FIORINO 1.3 até MY26",
+            "year": "2025 - 2026",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIFI301",
+                "value": 427.86
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIFI302",
+                "value": 481.85
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIFI303",
+                "value": 337.57
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIFI304",
+                "value": 994.87
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIFI305",
+                "value": 347.59
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIFI306",
+                "value": 558.22
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIFI307",
+                "value": 352.96
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIFI308",
+                "value": 994.87
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIFI309",
+                "value": 337.57
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIFI310",
+                "value": 430.83
+              }
+            ]
+          },
+          {
+            "id": "fiat_fiorino_04",
+            "name": "FIORINO 1.3 MY27",
+            "year": "2027",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIFI401",
+                "value": 366.3
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIFI402",
+                "value": 435.68
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIFI403",
+                "value": 291.4
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIFI404",
+                "value": 964.09
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIFI405",
+                "value": 286.03
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIFI406",
+                "value": 496.66
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIFI407",
+                "value": 291.4
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIFI408",
+                "value": 964.09
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIFI409",
+                "value": 291.4
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIFI410",
+                "value": 384.66
               }
             ]
           }
         ]
       },
       {
-        "model": "Argo X",
-        "photo": "fiat-argo-x",
+        "model": "Grand Siena",
+        "photo": "fiat-grand-siena",
         "versions": [
           {
-            "id": "fiat_argo-x_01",
-            "name": "ARGO X 1.0",
-            "year": "2021 - 2026",
+            "id": "fiat_grand-siena_01",
+            "name": "GRAND SIENA 1.0",
+            "year": "2021",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "9999905",
-                "value": 1027.0
+                "pn": "CSFIGS101",
+                "value": 306.99
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "9999905",
-                "value": 1046.0
+                "pn": "CSFIGS102",
+                "value": 377.03
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "9999905",
-                "value": 1128.0
+                "pn": "CSFIGS103",
+                "value": 375.22
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "9999905",
-                "value": 1046.0
+                "pn": "CSFIGS104",
+                "value": 322.3
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "9999905",
-                "value": 1762.0
+                "pn": "CSFIGS105",
+                "value": 235.02
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "9999905",
-                "value": 1027.0
+                "pn": "CSFIGS106",
+                "value": 602.9
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "9999905",
-                "value": 1046.0
+                "pn": "CSFIGS107",
+                "value": 240.39
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "9999905",
-                "value": 1128.0
+                "pn": "CSFIGS108",
+                "value": 322.3
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "9999905",
-                "value": 1065.0
+                "pn": "CSFIGS109",
+                "value": 375.22
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "9999905",
-                "value": 1027.0
+                "pn": "CSFIGS110",
+                "value": 327.67
               }
             ]
           },
           {
-            "id": "fiat_argo-x_02",
-            "name": "ARGO X 1.0T",
-            "year": "2021 - 2027",
+            "id": "fiat_grand-siena_02",
+            "name": "GRAND SIENA 1.4",
+            "year": "2021",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "9999905",
-                "value": 1027.0
+                "pn": "CSFICS201",
+                "value": 306.99
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "9999905",
-                "value": 1046.0
+                "pn": "CSFICS202",
+                "value": 377.03
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "9999905",
-                "value": 1128.0
+                "pn": "CSFICS203",
+                "value": 341.62
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "9999905",
-                "value": 1046.0
+                "pn": "CSFICS204",
+                "value": 322.3
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "9999905",
-                "value": 1762.0
+                "pn": "CSFICS205",
+                "value": 235.02
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "9999905",
-                "value": 1027.0
+                "pn": "CSFICS206",
+                "value": 593.3
               },
               {
                 "n": 7,
                 "label": "7ª revisão",
-                "pn": "9999905",
-                "value": 1046.0
+                "pn": "CSFICS207",
+                "value": 240.39
               },
               {
                 "n": 8,
                 "label": "8ª revisão",
-                "pn": "9999905",
-                "value": 1128.0
+                "pn": "CSFICS208",
+                "value": 322.3
               },
               {
                 "n": 9,
                 "label": "9ª revisão",
-                "pn": "9999905",
-                "value": 1065.0
+                "pn": "CSFICS209",
+                "value": 341.62
               },
               {
                 "n": 10,
                 "label": "10ª revisão",
-                "pn": "9999905",
-                "value": 1027.0
+                "pn": "CSFICS210",
+                "value": 327.67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "Palio",
+        "photo": "fiat-palio",
+        "versions": [
+          {
+            "id": "fiat_palio_01",
+            "name": "PALIO WEEKEND 1.4",
+            "year": "antigo",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIPA101",
+                "value": 306.99
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIPA102",
+                "value": 341.33
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIPA103",
+                "value": 280.82
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIPA104",
+                "value": 288.7
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIPA105",
+                "value": 236.81
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIPA106",
+                "value": 525.87
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIPA107",
+                "value": 240.39
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIPA108",
+                "value": 288.7
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIPA109",
+                "value": 280.82
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIPA110",
+                "value": 294.07
+              }
+            ]
+          },
+          {
+            "id": "fiat_palio_02",
+            "name": "PALIO WEEKEND 1.8",
+            "year": "antigo",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIPA201",
+                "value": 426.15
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIPA202",
+                "value": 488.69
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIPA203",
+                "value": 501.5
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIPA204",
+                "value": 424.74
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIPA205",
+                "value": 334.26
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIPA206",
+                "value": 743.95
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIPA207",
+                "value": 336.05
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIPA208",
+                "value": 424.74
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIPA209",
+                "value": 501.5
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIPA210",
+                "value": 428.32
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "model": "Uno",
+        "photo": "fiat-uno",
+        "versions": [
+          {
+            "id": "fiat_uno_01",
+            "name": "UNO 1.0 FIRE",
+            "year": "2021",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIUN101",
+                "value": 315.99
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIUN102",
+                "value": 385.44
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIUN103",
+                "value": 288.82
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIUN104",
+                "value": 330.3
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIUN105",
+                "value": 241.23
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIUN106",
+                "value": 566.48
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIUN107",
+                "value": 248.39
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIUN108",
+                "value": 330.3
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIUN109",
+                "value": 288.82
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIUN110",
+                "value": 337.46
+              }
+            ]
+          },
+          {
+            "id": "fiat_uno_02",
+            "name": "UNO 1.0 FIREFLY",
+            "year": "2021",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIUN201",
+                "value": 292.77
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIUN202",
+                "value": 366.92
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIUN203",
+                "value": 227.59
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIUN204",
+                "value": 753.88
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIUN205",
+                "value": 225.8
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIUN206",
+                "value": 416.36
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIUN207",
+                "value": 231.17
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIUN208",
+                "value": 753.88
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIUN209",
+                "value": 227.59
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIUN210",
+                "value": 320.85
+              }
+            ]
+          },
+          {
+            "id": "fiat_uno_03",
+            "name": "UNO 1.3 FIREFLY",
+            "year": "antigo",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSFIUN301",
+                "value": 362.97
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSFIUN302",
+                "value": 434.07
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSFIUN303",
+                "value": 289.99
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSFIUN304",
+                "value": 962.68
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSFIUN305",
+                "value": 288.2
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSFIUN306",
+                "value": 478.76
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSFIUN307",
+                "value": 293.57
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSFIUN308",
+                "value": 962.68
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSFIUN309",
+                "value": 289.99
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSFIUN310",
+                "value": 383.25
               }
             ]
           }
@@ -6453,6 +6453,79 @@ const REIMBURSEMENT_DATA = [
   {
     "brand": "Ram",
     "models": [
+      {
+        "model": "Dakota",
+        "photo": "ram-dakota",
+        "versions": [
+          {
+            "id": "ram_dakota_01",
+            "name": "Dakota 2.2D",
+            "year": "25/26 - Atual",
+            "revisions": [
+              {
+                "n": 1,
+                "label": "1ª revisão",
+                "pn": "CSRADK101",
+                "value": 1295.46
+              },
+              {
+                "n": 2,
+                "label": "2ª revisão",
+                "pn": "CSRADK102",
+                "value": 1183.72
+              },
+              {
+                "n": 3,
+                "label": "3ª revisão",
+                "pn": "CSRADK103",
+                "value": 909.82
+              },
+              {
+                "n": 4,
+                "label": "4ª revisão",
+                "pn": "CSRADK104",
+                "value": 1059.18
+              },
+              {
+                "n": 5,
+                "label": "5ª revisão",
+                "pn": "CSRADK105",
+                "value": 897.3
+              },
+              {
+                "n": 6,
+                "label": "6ª revisão",
+                "pn": "CSRADK106",
+                "value": 1071.7
+              },
+              {
+                "n": 7,
+                "label": "7ª revisão",
+                "pn": "CSRADK107",
+                "value": 909.82
+              },
+              {
+                "n": 8,
+                "label": "8ª revisão",
+                "pn": "CSRADK108",
+                "value": 1059.18
+              },
+              {
+                "n": 9,
+                "label": "9ª revisão",
+                "pn": "CSRADK109",
+                "value": 903.56
+              },
+              {
+                "n": 10,
+                "label": "10ª revisão",
+                "pn": "CSRADK110",
+                "value": 1077.96
+              }
+            ]
+          }
+        ]
+      },
       {
         "model": "Rampage",
         "photo": "ram-rampage",
@@ -6930,55 +7003,6 @@ const REIMBURSEMENT_DATA = [
         ]
       },
       {
-        "model": "Classic",
-        "photo": "ram-classic",
-        "versions": [
-          {
-            "id": "ram_classic_01",
-            "name": "RAM Classic",
-            "year": "22/22 - 23/23",
-            "revisions": [
-              {
-                "n": 1,
-                "label": "1ª revisão",
-                "pn": "CSRACL101",
-                "value": 1251.0
-              },
-              {
-                "n": 2,
-                "label": "2ª revisão",
-                "pn": "CSRACL102",
-                "value": 1153.12
-              },
-              {
-                "n": 3,
-                "label": "3ª revisão",
-                "pn": "CSRACL103",
-                "value": 1090.3
-              },
-              {
-                "n": 4,
-                "label": "4ª revisão",
-                "pn": "CSRACL104",
-                "value": 1389.02
-              },
-              {
-                "n": 5,
-                "label": "5ª revisão",
-                "pn": "CSRACL105",
-                "value": 1090.3
-              },
-              {
-                "n": 6,
-                "label": "6ª revisão",
-                "pn": "CSRACL106",
-                "value": 1055.42
-              }
-            ]
-          }
-        ]
-      },
-      {
         "model": "2500",
         "photo": "ram-2500",
         "versions": [
@@ -7163,73 +7187,49 @@ const REIMBURSEMENT_DATA = [
         ]
       },
       {
-        "model": "Dakota",
-        "photo": "ram-dakota",
+        "model": "Classic",
+        "photo": "ram-classic",
         "versions": [
           {
-            "id": "ram_dakota_01",
-            "name": "Dakota 2.2D",
-            "year": "25/26 - Atual",
+            "id": "ram_classic_01",
+            "name": "RAM Classic",
+            "year": "22/22 - 23/23",
             "revisions": [
               {
                 "n": 1,
                 "label": "1ª revisão",
-                "pn": "CSRADK101",
-                "value": 1295.46
+                "pn": "CSRACL101",
+                "value": 1251.0
               },
               {
                 "n": 2,
                 "label": "2ª revisão",
-                "pn": "CSRADK102",
-                "value": 1183.72
+                "pn": "CSRACL102",
+                "value": 1153.12
               },
               {
                 "n": 3,
                 "label": "3ª revisão",
-                "pn": "CSRADK103",
-                "value": 909.82
+                "pn": "CSRACL103",
+                "value": 1090.3
               },
               {
                 "n": 4,
                 "label": "4ª revisão",
-                "pn": "CSRADK104",
-                "value": 1059.18
+                "pn": "CSRACL104",
+                "value": 1389.02
               },
               {
                 "n": 5,
                 "label": "5ª revisão",
-                "pn": "CSRADK105",
-                "value": 897.3
+                "pn": "CSRACL105",
+                "value": 1090.3
               },
               {
                 "n": 6,
                 "label": "6ª revisão",
-                "pn": "CSRADK106",
-                "value": 1071.7
-              },
-              {
-                "n": 7,
-                "label": "7ª revisão",
-                "pn": "CSRADK107",
-                "value": 909.82
-              },
-              {
-                "n": 8,
-                "label": "8ª revisão",
-                "pn": "CSRADK108",
-                "value": 1059.18
-              },
-              {
-                "n": 9,
-                "label": "9ª revisão",
-                "pn": "CSRADK109",
-                "value": 903.56
-              },
-              {
-                "n": 10,
-                "label": "10ª revisão",
-                "pn": "CSRADK110",
-                "value": 1077.96
+                "pn": "CSRACL106",
+                "value": 1055.42
               }
             ]
           }

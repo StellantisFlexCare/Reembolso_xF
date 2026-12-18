@@ -78,6 +78,14 @@ function onBrandChange() {
   showModelPhoto(null);
   $('versionYear').classList.add('hidden');
 
+  // Takeover de marca: o tema aplica sempre que a marca está selecionada;
+  // a intro em tela cheia ("a cena") toca só uma vez por marca (fica guardado).
+  applyBrandTheme(brand);
+  if (BRAND_TAKEOVER[brand] && !brandIntroSeen(brand)) {
+    playBrandIntro(brand);
+    markBrandIntroSeen(brand);
+  }
+
   const b = getBrand(brand);
   if (!b) return;
   b.models.forEach(m => {
@@ -137,6 +145,101 @@ function onVersionChange() {
 
 function onRevisionChange() {
   hideResult();
+}
+
+// ---- Takeover de marca (RAM / Jeep) ----
+// Config por marca: classe do tema, classe de fundo da intro, emblema do
+// cabeçalho e logo da intro em tela cheia. Para adicionar uma marca, basta
+// uma entrada aqui + as cores em style.css (body.<tema> e #brandIntro.<fundo>).
+const BRAND_TAKEOVER = {
+  Ram: {
+    theme: 'ram-theme',
+    introBg: 'brand-ram',
+    emblem: 'assets/img/ram-symbol.png',
+    logo: 'assets/img/ram-logo.png',
+  },
+  Jeep: {
+    theme: 'jeep-theme',
+    introBg: 'brand-jeep',
+    emblem: 'assets/img/jeep-logo.png',
+    logo: 'assets/img/jeep-logo.png',
+  },
+  Fiat: {
+    theme: 'fiat-theme',
+    introBg: 'brand-fiat',
+    emblem: 'assets/img/fiat-symbol.png',
+    logo: 'assets/img/fiat-logo.png',
+  },
+};
+
+// A intro daquela marca já foi vista NESTA visita? (sessionStorage: zera ao
+// recarregar/abrir de novo, mas não repete ao trocar de marca na mesma sessão)
+function brandIntroSeen(brand) {
+  try { return sessionStorage.getItem('brandIntroSeen_' + brand) === '1'; }
+  catch (e) { return false; }
+}
+function markBrandIntroSeen(brand) {
+  try { sessionStorage.setItem('brandIntroSeen_' + brand, '1'); } catch (e) {}
+}
+
+// Liga o visual da marca (cabeçalho, cores e emblema no lugar da Stellantis),
+// ou reverte ao padrão Stellantis quando a marca não tem takeover.
+function applyBrandTheme(brand) {
+  const cfg = BRAND_TAKEOVER[brand] || null;
+  const body = document.body;
+  Object.values(BRAND_TAKEOVER).forEach(c => body.classList.remove(c.theme));
+
+  const stell = $('brandEmblem');
+  const alt = $('brandEmblemAlt');
+  if (cfg) {
+    body.classList.add(cfg.theme);
+    if (alt) {
+      alt.src = cfg.emblem;
+      alt.alt = brand;
+      alt.style.visibility = '';
+      alt.classList.remove('hidden');
+    }
+    if (stell) stell.classList.add('hidden');
+  } else {
+    if (alt) alt.classList.add('hidden');
+    if (stell) stell.classList.remove('hidden');
+  }
+}
+
+// ---- Intro de marca em tela cheia ----
+// Toca o "reveal" da logo da marca. Clicar/tocar pula. Respeita
+// prefers-reduced-motion.
+function playBrandIntro(brand) {
+  const cfg = BRAND_TAKEOVER[brand];
+  const el = $('brandIntro');
+  if (!cfg || !el) return;
+
+  const img = $('brandIntroLogo');
+  if (img) { img.src = cfg.logo; img.alt = brand; }
+
+  // fundo da marca
+  Object.values(BRAND_TAKEOVER).forEach(c => el.classList.remove(c.introBg));
+  el.classList.add(cfg.introBg);
+
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  clearTimeout(window.__brandIntroTimer);
+  el.classList.remove('hidden', 'intro-out');
+  void el.offsetWidth; // reinicia as animações
+  el.classList.add('intro-in');
+
+  const hold = reduce ? 900 : 2200;
+  window.__brandIntroTimer = setTimeout(hideBrandIntro, hold);
+}
+
+function hideBrandIntro() {
+  const el = $('brandIntro');
+  if (!el || el.classList.contains('hidden')) return;
+  clearTimeout(window.__brandIntroTimer);
+  el.classList.add('intro-out');
+  setTimeout(() => {
+    el.classList.add('hidden');
+    el.classList.remove('intro-in', 'intro-out');
+  }, 420);
 }
 
 function hideResult() {

@@ -201,3 +201,186 @@
         animation: none !important;
       }
     }
+
+    /* ======= Takeover de marca (RAM / Jeep) ======= */
+
+    /* ---- Tema RAM: cabeçalho escuro metálico ---- */
+    body.ram-theme header {
+      background-image: linear-gradient(118deg, #0b0f14 0%, #1c2733 58%, #05080c 100%) !important;
+    }
+    body.ram-theme #calcBtn { background-color: #141b24; }
+    body.ram-theme #calcBtn:hover { background-color: #05080c; }
+    body.ram-theme span.bg-brand-800 { background-color: #141b24 !important; }
+    body.ram-theme select:focus,
+    body.ram-theme input:focus {
+      box-shadow: 0 0 0 4px rgba(20, 27, 36, 0.14) !important;
+      border-color: #1c2733 !important;
+    }
+    body.ram-theme {
+      background:
+        radial-gradient(circle at 100% 0%, rgba(90, 104, 120, 0.12), transparent 28rem),
+        linear-gradient(180deg, #eceff3 0%, #f6f8fa 38%, #f6f8fa 100%);
+    }
+
+    /* ---- Tema Jeep: cabeçalho preto (logo cromada) ---- */
+    body.jeep-theme header {
+      background-image: linear-gradient(118deg, #000000 0%, #1b1b1f 58%, #000000 100%) !important;
+    }
+    body.jeep-theme #calcBtn { background-color: #17171a; }
+    body.jeep-theme #calcBtn:hover { background-color: #000000; }
+    body.jeep-theme span.bg-brand-800 { background-color: #17171a !important; }
+    body.jeep-theme select:focus,
+    body.jeep-theme input:focus {
+      box-shadow: 0 0 0 4px rgba(20, 20, 22, 0.16) !important;
+      border-color: #1b1b1f !important;
+    }
+    body.jeep-theme {
+      background:
+        radial-gradient(circle at 100% 0%, rgba(90, 90, 96, 0.12), transparent 28rem),
+        linear-gradient(180deg, #ececed 0%, #f6f6f7 38%, #f6f6f7 100%);
+    }
+
+    /* ---- Tema Fiat: cabeçalho vermelho ---- */
+    body.fiat-theme header {
+      background-image: linear-gradient(118deg, #4a0c10 0%, #b0161d 56%, #2e0608 100%) !important;
+    }
+    body.fiat-theme #calcBtn { background-color: #b0161d; }
+    body.fiat-theme #calcBtn:hover { background-color: #7d1015; }
+    body.fiat-theme span.bg-brand-800 { background-color: #b0161d !important; }
+    body.fiat-theme select:focus,
+    body.fiat-theme input:focus {
+      box-shadow: 0 0 0 4px rgba(176, 22, 29, 0.16) !important;
+      border-color: #b0161d !important;
+    }
+    body.fiat-theme {
+      background:
+        radial-gradient(circle at 100% 0%, rgba(200, 50, 50, 0.12), transparent 28rem),
+        linear-gradient(180deg, #f4eeee 0%, #f8f6f6 38%, #f8f6f6 100%);
+    }
+
+    /* transição suave do takeover */
+    header, #calcBtn, body {
+      transition: background-color 420ms ease, background-image 420ms ease;
+    }
+
+    /* ======= Intro de marca em tela cheia ======= */
+    #brandIntro {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      /* escondido por padrão: NÃO pode interceptar o mouse da página.
+         Vira flex só durante a intro (regras .intro-in/out abaixo). */
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+    }
+
+    /* fundo por marca (logos têm texto claro -> fundo escuro dramático) */
+    #brandIntro.brand-ram {
+      background:
+        radial-gradient(circle at 50% 44%, rgba(70, 82, 96, 0.55), transparent 60%),
+        linear-gradient(160deg, #0b0f14 0%, #141b24 55%, #05080c 100%);
+    }
+    #brandIntro.brand-jeep {
+      background:
+        radial-gradient(circle at 50% 44%, rgba(120, 120, 128, 0.45), transparent 60%),
+        linear-gradient(160deg, #000000 0%, #17171a 55%, #000000 100%);
+    }
+    #brandIntro.brand-fiat {
+      background:
+        radial-gradient(circle at 50% 38%, rgba(150, 24, 30, 0.38), transparent 52%),
+        linear-gradient(160deg, #1a0305 0%, #330709 55%, #0a0203 100%);
+    }
+
+    #brandIntro.intro-in {
+      display: flex;
+      animation: introBackdropIn 320ms ease-out forwards;
+    }
+    #brandIntro.intro-out {
+      display: flex;
+      animation: introBackdropOut 400ms ease-in forwards;
+    }
+
+    @keyframes introBackdropIn  { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes introBackdropOut { from { opacity: 1; } to { opacity: 0; } }
+
+    #brandIntroStage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #brandIntroLogo {
+      display: block;
+      width: min(34.5vw, 204px); /* RAM (padrão): mesma proporção/tamanho geral das outras marcas */
+      max-width: 88vw;
+      height: auto;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55));
+    }
+
+    /* Tamanho da "escrita" padronizado: a altura das letras de todas as
+       marcas é igualada à da RAM (referência em 520px). Como cada logo tem
+       proporções diferentes, cada marca recebe sua largura (ratio mantido
+       em vw para escalar igual no mobile). */
+    #brandIntro.brand-jeep #brandIntroLogo {
+      width: min(22.7vw, 134px);
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55));
+    }
+    #brandIntro.brand-fiat #brandIntroLogo {
+      width: min(25vw, 148px);
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55));
+    }
+
+    /* Logo entra deslizando na horizontal (sem cair/girar) */
+    .intro-in #brandIntroLogo {
+      animation: brandLogoIn 760ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes brandLogoIn {
+      0%   { opacity: 0; transform: translateX(-80px); }
+      60%  { opacity: 1; }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Brilho metálico varrendo a logo */
+    #brandShine {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .intro-in #brandShine::before {
+      content: "";
+      position: absolute;
+      top: -20%;
+      left: -60%;
+      width: 42%;
+      height: 140%;
+      background: linear-gradient(100deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.0) 20%,
+        rgba(255, 255, 255, 0.9) 50%,
+        rgba(255, 255, 255, 0.0) 80%,
+        transparent 100%);
+      transform: skewX(-16deg);
+      mix-blend-mode: overlay;
+      animation: brandShineSweep 950ms ease-in-out 620ms both;
+    }
+
+    @keyframes brandShineSweep {
+      0%   { left: -60%; opacity: 0; }
+      20%  { opacity: 1; }
+      100% { left: 120%; opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .intro-in #brandIntroLogo,
+      .intro-in #brandShine::before {
+        animation: none !important;
+      }
+      .intro-in #brandIntroLogo { opacity: 1; }
+    }
