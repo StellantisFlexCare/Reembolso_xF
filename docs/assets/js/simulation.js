@@ -1,10 +1,18 @@
 // Seleção (marca -> modelo -> versão -> revisão) e cálculo do complemento.
 // Depende de REIMBURSEMENT_DATA (data.js).
 
-let currentResult = null; // { pn, value, pnFixo, ... } usado para copiar o PN
+let currentResult = null; // { pn, value, pnFixo, ... } usado para copiar a LOP
 
-// PN fixo por marca usado na emissão da NF (constante de negócio — não vem da planilha).
-const BRAND_FIXED_PN = { Jeep: 'NPN', Ram: 'NPN', Fiat: '9999905' };
+// LOP (operação de mão de obra) fixa por marca usada na emissão da NF de serviços
+// (constante de negócio — não vem da planilha). CJDR (Jeep/Ram) = 97756555; Fiat = 9910A10.
+const BRAND_FIXED_PN = { Jeep: '97756555', Ram: '97756555', Fiat: '9910A10' };
+
+// Instrução de lançamento da operação de mão de obra por marca, exibida no resultado.
+const BRAND_OP_NOTE = {
+  Fiat: 'Lance a operação de mão de obra 9910A10 com o número e o valor da fatura do cliente.',
+  Jeep: 'Lance a operação de mão de obra 97756555 com 0 (zero) horas de trabalho, o número e o valor da fatura do cliente.',
+  Ram: 'Lance a operação de mão de obra 97756555 com 0 (zero) horas de trabalho, o número e o valor da fatura do cliente.',
+};
 
 // ---- Helpers de moeda (pt-BR) ----
 function formatCurrency(n) {
@@ -270,12 +278,12 @@ function calcular() {
   if (!rev) { showToast('Selecione a revisão.', 'warn'); return; }
 
   const nf = parseCurrency($('nfValue').value);
-  if (isNaN(nf) || nf <= 0) { showToast('Informe o valor das peças do ESIGI.', 'warn'); return; }
+  if (isNaN(nf) || nf <= 0) { showToast('Informe o valor de serviço no eSigi.', 'warn'); return; }
 
-  if (!rev.pn) { showToast('Esta revisão não tem PN na tabela.', 'warn'); return; }
+  if (!rev.pn) { showToast('Esta revisão não tem LOP na tabela.', 'warn'); return; }
 
-  const tableValue = rev.value; // pode ser null (reembolso das peças, "valor da tabela")
-  // Complemento = reembolso das peças (tabela) − valor das peças do ESIGI (informado).
+  const tableValue = rev.value; // pode ser null (reembolso dos serviços, "valor da tabela")
+  // Complemento = reembolso dos serviços (tabela) − valor de serviço no eSigi (informado).
   const complemento = tableValue == null ? null : tableValue - nf;
 
   // Efeito: botão entra em "Calculando..." e o resultado surge logo em seguida.
@@ -328,7 +336,16 @@ function retriggerAnim(el, cls) {
 
 function renderResult({ brand, model, version, rev, nf, tableValue, complemento }) {
   const pnFixo = BRAND_FIXED_PN[brand] || '—';
-  currentResult = { pn: rev.pn, value: complemento, pnFixo };
+  // Guarda todos os dados da cotação para copiar o valor/LOP e gerar o PDF.
+  currentResult = {
+    pn: rev.pn, value: complemento, pnFixo,
+    brand, model,
+    versionName: version.name,
+    year: version.year || '',
+    revLabel: rev.label,
+    nf, tableValue,
+    opNote: BRAND_OP_NOTE[brand] || '',
+  };
 
   $('resPnFixoMono').textContent = pnFixo;
 
@@ -343,12 +360,15 @@ function renderResult({ brand, model, version, rev, nf, tableValue, complemento 
     currentResult.value = null;
   } else if (complemento <= 0) {
     valueEl.textContent = formatCurrency(0);
-    noteEl.textContent = `Valor das peças do ESIGI maior ou igual ao reembolso das peças (${formatCurrency(tableValue)}). Não há valor a complementar.`;
+    noteEl.textContent = `Valor de serviço no eSigi maior ou igual ao reembolso dos serviços (${formatCurrency(tableValue)}). Não há valor a complementar.`;
     noteEl.classList.remove('hidden');
   } else {
     animateCurrency(valueEl, complemento);
     retriggerAnim(valueEl, 'value-pop');
   }
+
+  const opNoteEl = $('resOpNote');
+  if (opNoteEl) opNoteEl.textContent = BRAND_OP_NOTE[brand] || '';
 
   $('resVehicle').textContent = `${brand} ${model} — ${version.name}`;
   $('resRevision').textContent = rev.label;

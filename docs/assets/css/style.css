@@ -392,3 +392,33 @@
       }
       .intro-in #brandIntroLogo { opacity: 1; }
     }
+
+    /* ======= Folha de impressão / PDF da cotação ======= */
+    /* Oculta em tela; só aparece durante a impressão (Salvar como PDF). */
+    #printSheet { display: none; }
+
+    @media print {
+      @page { size: A4; margin: 14mm; }
+
+      html, body {
+        background: #ffffff !important;
+        /* desliga o takeover de marca na impressão */
+        background-image: none !important;
+      }
+
+      /* Esconde toda a interface, deixando apenas a folha do PDF. */
+      body > *:not(#printSheet) { display: none !important; }
+
+      #printSheet {
+        display: block !important;
+        position: static;
+        width: 100%;
+        color: #0f172a;
+      }
+
+      /* Garante que cores/realces sejam impressos (Chrome/Edge). */
+      #printSheet, #printSheet * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
