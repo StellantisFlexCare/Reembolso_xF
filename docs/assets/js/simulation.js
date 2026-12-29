@@ -394,4 +394,10 @@ document.addEventListener('DOMContentLoaded', () => {
   $('modelSelect').addEventListener('change', onModelChange);
   $('versionSelect').addEventListener('change', onVersionChange);
   $('revisionSelect').addEventListener('change', onRevisionChange);
+
+  // Pré-carrega os logos das marcas para o PDF já ter a imagem em cache
+  // (a folha de impressão é gerada e impressa de forma síncrona).
+  Object.values(BRAND_TAKEOVER).forEach((c) => {
+    if (c && c.logo) { const im = new Image(); im.src = c.logo; }
+  });
 });

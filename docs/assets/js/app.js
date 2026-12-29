@@ -169,19 +169,11 @@ function salvarPdf() {
   }
   window.addEventListener('afterprint', restore);
 
-  // Só imprime depois que as imagens (logo e foto) estiverem prontas,
-  // senão o PDF pode sair sem elas.
-  const imgs = Array.from(sheet.querySelectorAll('img'));
-  const pending = imgs.filter((im) => !(im.complete && im.naturalWidth > 0));
-  if (!pending.length) { window.print(); return; }
-
-  let done = 0, fired = false;
-  const go = () => { if (!fired) { fired = true; window.print(); } };
-  pending.forEach((im) => {
-    im.addEventListener('load', () => { if (++done >= pending.length) go(); });
-    im.addEventListener('error', () => { if (++done >= pending.length) go(); });
-  });
-  setTimeout(go, 1500); // fallback caso alguma imagem demore/falhe
+  // Imprime de forma SÍNCRONA, dentro do gesto do clique. O Edge bloqueia
+  // window.print() chamado de forma assíncrona (timer/evento); o Chrome não.
+  // Os logos são pré-carregados no bind e a foto do veículo já está em tela,
+  // então as imagens já estão prontas aqui.
+  window.print();
 }
 
 // Modal de informações rápido
