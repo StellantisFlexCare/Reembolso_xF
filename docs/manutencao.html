@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Em manutenção - Reembolso de Revisão FlexCare</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef6ff',
+              100: '#d9ebff',
+              600: '#0052a3',
+              800: '#003366',
+              900: '#002244',
+            },
+            emerald: {
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: '"Plus Jakarta Sans"', sans-serif; }
+    @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .floaty { animation: floaty 3.5s ease-in-out infinite; }
+  </style>
+</head>
+
+<body class="min-h-screen bg-slate-50 text-slate-800 antialiased flex flex-col">
+
+  <!-- Header Superior -->
+  <header class="bg-gradient-to-r from-brand-900 via-brand-800 to-slate-900 text-white shadow-lg">
+    <div class="w-full max-w-md md:max-w-none mx-auto px-4 md:px-8 py-3.5 flex items-center space-x-3">
+      <div class="flex h-12 w-16 flex-shrink-0 items-center justify-center">
+        <img src="assets/img/Stellantis-Emblem.png" alt="Stellantis"
+          class="h-14 w-20 object-contain brightness-0 invert" onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="min-w-0">
+        <h1 class="text-[14px] font-bold tracking-tight text-white leading-tight">Reembolso de Revisão</h1>
+        <span class="text-[10px] font-semibold text-emerald-300 tracking-wide uppercase">FlexCare &middot; Consulta de PN</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class="w-full max-w-md mx-auto px-4 py-12 flex-1 flex flex-col items-center justify-center text-center">
+
+    <div class="floaty w-24 h-24 rounded-3xl bg-gradient-to-br from-brand-800 to-brand-900 text-emerald-300 flex items-center justify-center text-5xl shadow-xl mb-7">
+      <i class="fa-solid fa-screwdriver-wrench"></i>
+    </div>
+
+    <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-full px-3 py-1 mb-4">
+      <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+      Em manutenção
+    </span>
+
+    <h2 class="text-2xl font-black text-slate-900 leading-tight tracking-tight">
+      Estamos fazendo melhorias
+    </h2>
+
+    <p class="text-sm text-slate-500 mt-3 leading-relaxed max-w-sm">
+      A ferramenta de consulta está temporariamente indisponível enquanto realizamos uma atualização.
+      Volte em alguns instantes.
+    </p>
+
+    <div class="mt-8 w-full max-w-xs bg-white rounded-2xl p-4 shadow-sm border border-slate-200/80 flex items-center gap-3.5 text-left">
+      <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 flex items-center justify-center flex-shrink-0 text-lg">
+        <i class="fa-solid fa-clock-rotate-left"></i>
+      </div>
+      <div>
+        <p class="text-xs font-bold text-slate-800 leading-tight">Voltamos em breve</p>
+        <p class="text-[11px] text-slate-500 mt-0.5">Obrigado pela paciência.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Rodapé de divulgação do desenvolvedor -->
+  <footer class="border-t border-slate-200/70 bg-white/50">
+    <div class="w-full max-w-md md:max-w-none mx-auto px-4 md:px-8 py-6 flex flex-col items-center gap-2.5 text-center">
+      <p class="text-sm font-semibold text-slate-700">Desenvolvido por Gabriel Lucas</p>
+      <div class="flex items-center gap-3 mt-1">
+        <a href="https://instagram.com/31biel" target="_blank" rel="noopener" aria-label="Instagram de Gabriel Lucas"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-500 shadow-sm hover:text-brand-800 hover:border-brand-800 transition-colors">
+          <i class="fa-brands fa-instagram text-lg"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/gabriellucassousa/" target="_blank" rel="noopener" aria-label="LinkedIn de Gabriel Lucas"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-500 shadow-sm hover:text-brand-800 hover:border-brand-800 transition-colors">
+          <i class="fa-brands fa-linkedin-in text-lg"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
